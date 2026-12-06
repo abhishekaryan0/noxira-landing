@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import { Navbar } from "./Navbar";
 import { HeroSection } from "./HeroSection";
+import { PlatformArchitectureSection } from "./PlatformArchitectureSection";
 import { ProductExplorer, ExplorerTabId } from "./product-explorer/ProductExplorer";
 import { FinalCtaAndFooter } from "./FinalCtaAndFooter";
 import { ContactSalesModal } from "./ContactSalesModal";
@@ -19,6 +20,7 @@ export function LandingShell({ children }: { children: React.ReactNode }) {
       />
       <main className="flex-1">
         <HeroSection />
+        <PlatformArchitectureSection />
         <ProductExplorer activeTab={explorerTab} onSelectTab={setExplorerTab} />
         {children}
       </main>

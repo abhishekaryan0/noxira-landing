@@ -112,7 +112,7 @@ export function FinalCtaAndFooter({ onOpenContact }: { onOpenContact: () => void
               </div>
               <ul className="space-y-2 text-sm">
                 <li>
-                  <Link href="/#top" className="hover:text-white transition-colors">
+                  <Link href="/about" className="hover:text-white transition-colors">
                     About
                   </Link>
                 </li>

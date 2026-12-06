@@ -129,6 +129,7 @@ export function Navbar({
             ...(SITE_CONFIG.publicPricingEnabled
               ? [{ label: "Pricing", href: SITE_CONFIG.pricingUrl }]
               : []),
+            { label: "About", href: "/about" },
           ].map((link) => (
             <Link
               key={link.label}
@@ -228,6 +229,13 @@ export function Navbar({
               Pricing
             </Link>
           )}
+          <Link
+            href="/about"
+            onClick={() => setMobileOpen(false)}
+            className="block py-2 text-sm font-semibold text-[#111827] dark:text-slate-100"
+          >
+            About
+          </Link>
           <div className="pt-3 border-t border-[#E2E8F0] dark:border-slate-800 flex flex-col gap-2">
             <button
               type="button"

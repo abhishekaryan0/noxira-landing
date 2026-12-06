@@ -85,7 +85,7 @@ export function DemoDashboardFrame({
 }) {
   return (
     <div className="rounded-xl border border-[#E2E8F0] dark:border-slate-800 bg-white dark:bg-slate-900 shadow-lg overflow-hidden text-left">
-      <div className="flex min-h-[380px] max-h-[540px]">
+      <div className="flex min-h-[360px]">
         {/* Actual ClientSidebar Match */}
         <aside
           className={`${
@@ -205,7 +205,7 @@ export function DemoDashboardFrame({
             </div>
           </div>
 
-          <div className="flex-1 min-w-0 overflow-y-auto">{children}</div>
+          <div className="flex-1 min-w-0">{children}</div>
         </div>
       </div>
     </div>

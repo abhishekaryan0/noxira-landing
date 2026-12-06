@@ -55,21 +55,8 @@ export default function WebsiteChatDemo() {
   };
 
   return (
-    <div className="rounded-xl border border-[#E2E8F0] bg-white shadow-sm overflow-hidden">
-      <div className="px-4 py-3 bg-[#F8FAFC] border-b border-[#E2E8F0] flex flex-wrap items-center justify-between gap-2">
-        <div>
-          <div className="text-sm font-bold text-[#111827]">
-            Bring Customer Conversations Directly to Your Website.
-          </div>
-          <div className="text-xs text-[#64748B]">
-            Send a message from the Website Widget on the left and reply from the Noxira Agent
-            Inbox on the right.
-          </div>
-        </div>
-        <DemoBadge />
-      </div>
-
-      <div className="grid grid-cols-1 lg:grid-cols-12 p-5 gap-6">
+    <div className="bg-white dark:bg-slate-900">
+      <div className="grid grid-cols-1 lg:grid-cols-12 p-4 gap-5">
         {/* Left: Embedded Website Page + Chat Widget */}
         <div className="lg:col-span-6 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4 flex flex-col justify-between min-h-[380px]">
           <div className="flex items-center justify-between border-b border-[#E2E8F0] pb-2.5 text-xs">

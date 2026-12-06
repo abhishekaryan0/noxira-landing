@@ -12,20 +12,8 @@ export default function AutomationDemo() {
   const [followUp, setFollowUp] = useState("Send Approved Response");
 
   return (
-    <div className="rounded-xl border border-[#E2E8F0] bg-white shadow-sm overflow-hidden">
-      <div className="px-4 py-3 bg-[#F8FAFC] border-b border-[#E2E8F0] flex flex-wrap items-center justify-between gap-2">
-        <div>
-          <div className="text-sm font-bold text-[#111827]">
-            Make Repetitive Communication Workflows Simpler.
-          </div>
-          <div className="text-xs text-[#64748B]">
-            Configure trigger, condition, and routing actions in this frontend-only workflow demo.
-          </div>
-        </div>
-        <DemoBadge />
-      </div>
-
-      <div className="grid grid-cols-1 lg:grid-cols-12 p-5 gap-6 items-start">
+    <div className="bg-white dark:bg-slate-900">
+      <div className="grid grid-cols-1 lg:grid-cols-12 p-4 gap-5 items-start">
         {/* Left: Controls */}
         <div className="lg:col-span-5 space-y-4">
           <div className="flex items-center justify-between rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5">

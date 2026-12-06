@@ -89,12 +89,12 @@ export function ProductExplorer({
   return (
     <section
       id="product-explorer"
-      className="relative overflow-hidden bg-[#F8FAFC] dark:bg-slate-950 py-12 border-b border-[#E2E8F0] dark:border-slate-800"
+      className="relative overflow-hidden bg-[#F8FAFC] dark:bg-slate-950 py-8 border-b border-[#E2E8F0] dark:border-slate-800"
     >
       <SectionBackdrop variant="light" />
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-5">
-        <div className="max-w-3xl mx-auto text-center space-y-2">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
+        <div className="max-w-3xl mx-auto text-center space-y-1.5">
           <div className="text-xs font-semibold uppercase tracking-wider text-[#2563EB]">
             Interactive Product Explorer
           </div>

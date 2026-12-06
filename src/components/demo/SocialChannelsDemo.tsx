@@ -69,20 +69,7 @@ export default function SocialChannelsDemo() {
   };
 
   return (
-    <div className="rounded-xl border border-[#E2E8F0] bg-white shadow-sm overflow-hidden relative">
-      <div className="px-4 py-3 bg-[#F8FAFC] border-b border-[#E2E8F0] flex flex-wrap items-center justify-between gap-2">
-        <div>
-          <div className="text-sm font-bold text-[#111827]">
-            Connect Multiple Business Accounts. Manage Them Together.
-          </div>
-          <div className="text-xs text-[#64748B]">
-            Sample demo accounts shown below. Filter by platform or click Manage Access to preview
-            team assignments.
-          </div>
-        </div>
-        <DemoBadge />
-      </div>
-
+    <div className="bg-white dark:bg-slate-900 relative">
       {/* Filters */}
       <div className="px-5 pt-4 flex flex-wrap items-center gap-2">
         {(

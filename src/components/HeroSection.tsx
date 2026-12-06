@@ -85,7 +85,7 @@ export function HeroSection() {
   return (
     <section
       id="top"
-      className="relative bg-[#101D35] text-white pt-28 pb-20 lg:pt-32 lg:pb-24 overflow-hidden"
+      className="relative bg-[#101D35] text-white pt-24 pb-12 lg:pt-28 lg:pb-14 overflow-hidden"
     >
       <SectionBackdrop variant="navy" />
 

@@ -100,23 +100,9 @@ export default function UnifiedInboxDemo() {
   };
 
   return (
-    <div className="rounded-xl border border-[#E2E8F0] bg-white shadow-sm overflow-hidden">
-      {/* Header */}
-      <div className="px-4 py-3 bg-[#F8FAFC] border-b border-[#E2E8F0] flex flex-wrap items-center justify-between gap-2">
-        <div>
-          <div className="text-sm font-bold text-[#111827]">
-            All Your Customer Conversations in One Inbox.
-          </div>
-          <div className="text-xs text-[#64748B]">
-            Filter channels, switch conversations, change statuses, or send a simulated reply or
-            internal note.
-          </div>
-        </div>
-        <DemoBadge />
-      </div>
-
+    <div className="bg-white dark:bg-slate-900">
       {/* 3-Panel Layout */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 min-h-[460px]">
+      <div className="grid grid-cols-1 lg:grid-cols-12 min-h-[380px]">
         {/* Left: Conversation List */}
         <div className="lg:col-span-4 border-b lg:border-b-0 lg:border-r border-[#E2E8F0] bg-[#F8FAFC] p-3 space-y-2.5">
           <div className="relative">

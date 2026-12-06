@@ -20,19 +20,7 @@ export default function BroadcastDemo() {
     DEMO_AUDIENCES.find((a) => a.id === audienceId) || DEMO_AUDIENCES[0];
 
   return (
-    <div className="rounded-xl border border-[#E2E8F0] bg-white shadow-sm overflow-hidden">
-      <div className="px-4 py-3 bg-[#F8FAFC] border-b border-[#E2E8F0] flex flex-wrap items-center justify-between gap-2">
-        <div>
-          <div className="text-sm font-bold text-[#111827]">
-            Create and Manage Customer Campaigns.
-          </div>
-          <div className="text-xs text-[#64748B]">
-            Walk through the 4-step campaign workflow or review existing sample campaigns.
-          </div>
-        </div>
-        <DemoBadge />
-      </div>
-
+    <div className="bg-white dark:bg-slate-900">
       <div className="grid grid-cols-1 lg:grid-cols-12">
         {/* Left: Interactive 4-Step Campaign Wizard */}
         <div className="lg:col-span-7 p-5 border-b lg:border-b-0 lg:border-r border-[#E2E8F0] space-y-5">

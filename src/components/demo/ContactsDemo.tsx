@@ -32,19 +32,7 @@ export default function ContactsDemo() {
   const active = filtered.find((c) => c.id === selected.id) || filtered[0] || selected;
 
   return (
-    <div className="rounded-xl border border-[#E2E8F0] bg-white shadow-sm overflow-hidden">
-      <div className="px-4 py-3 bg-[#F8FAFC] border-b border-[#E2E8F0] flex flex-wrap items-center justify-between gap-2">
-        <div>
-          <div className="text-sm font-bold text-[#111827]">
-            Keep Your Customer Information Organized.
-          </div>
-          <div className="text-xs text-[#64748B]">
-            Search sample contacts, filter by channel or tag, and inspect recent interactions.
-          </div>
-        </div>
-        <DemoBadge />
-      </div>
-
+    <div className="bg-white dark:bg-slate-900">
       {/* Filter Bar */}
       <div className="px-5 pt-4 flex flex-wrap items-center gap-3">
         <div className="relative flex-1 min-w-[200px]">

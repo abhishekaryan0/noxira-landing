@@ -13,19 +13,7 @@ export default function AnalyticsDemo() {
   const maxVal = Math.max(...report.bars.map((b) => b.incoming));
 
   return (
-    <div className="rounded-xl border border-[#E2E8F0] bg-white shadow-sm overflow-hidden">
-      <div className="px-4 py-3 bg-[#F8FAFC] border-b border-[#E2E8F0] flex flex-wrap items-center justify-between gap-2">
-        <div>
-          <div className="text-sm font-bold text-[#111827]">
-            Understand Your Communication Performance.
-          </div>
-          <div className="text-xs text-[#64748B]">
-            Switch sample date ranges or report views below (illustrative demonstration figures).
-          </div>
-        </div>
-        <DemoBadge />
-      </div>
-
+    <div className="bg-white dark:bg-slate-900">
       {/* Controls */}
       <div className="px-5 pt-4 flex flex-wrap items-center justify-between gap-3">
         <div className="flex items-center gap-2">

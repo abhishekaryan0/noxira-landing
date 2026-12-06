@@ -42,8 +42,8 @@ export default function PrivacyPage() {
           </p>
           <p>
             For privacy inquiries regarding your organization workspace, please contact{" "}
-            <a href="mailto:sales@noxira.io" className="text-[#2563EB] font-medium hover:underline">
-              sales@noxira.io
+            <a href="mailto:sales@noxira.in" className="text-[#2563EB] font-medium hover:underline">
+              sales@noxira.in
             </a>
             .
           </p>

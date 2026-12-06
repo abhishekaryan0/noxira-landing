@@ -69,39 +69,39 @@ export function FinalCtaAndFooter({ onOpenContact }: { onOpenContact: () => void
               </div>
               <ul className="space-y-2 text-sm">
                 <li>
-                  <a href="#unified-inbox" className="hover:text-white transition-colors">
+                  <Link href="/#unified-inbox" className="hover:text-white transition-colors">
                     Unified Inbox
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="#channels" className="hover:text-white transition-colors">
+                  <Link href="/#channels" className="hover:text-white transition-colors">
                     Channels
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="#team-collaboration" className="hover:text-white transition-colors">
+                  <Link href="/#team-collaboration" className="hover:text-white transition-colors">
                     Team Management
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="#campaigns" className="hover:text-white transition-colors">
+                  <Link href="/#campaigns" className="hover:text-white transition-colors">
                     Broadcast
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="#automation" className="hover:text-white transition-colors">
+                  <Link href="/#automation" className="hover:text-white transition-colors">
                     Automation
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="#website-chat" className="hover:text-white transition-colors">
+                  <Link href="/#website-chat" className="hover:text-white transition-colors">
                     Website Chat
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="#analytics" className="hover:text-white transition-colors">
+                  <Link href="/#analytics" className="hover:text-white transition-colors">
                     Analytics
-                  </a>
+                  </Link>
                 </li>
               </ul>
             </div>
@@ -112,18 +112,19 @@ export function FinalCtaAndFooter({ onOpenContact }: { onOpenContact: () => void
               </div>
               <ul className="space-y-2 text-sm">
                 <li>
-                  <a href="#top" className="hover:text-white transition-colors">
+                  <Link href="/#top" className="hover:text-white transition-colors">
                     About
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <button
-                    type="button"
-                    onClick={onOpenContact}
-                    className="hover:text-white transition-colors"
-                  >
+                  <Link href="/pricing" className="hover:text-white transition-colors">
+                    Pricing
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/contact" className="hover:text-white transition-colors">
                     Contact
-                  </button>
+                  </Link>
                 </li>
                 <li>
                   <a href={SITE_CONFIG.loginUrl} className="hover:text-white transition-colors">

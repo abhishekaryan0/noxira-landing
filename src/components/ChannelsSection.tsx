@@ -47,22 +47,22 @@ const CHANNELS = [
 
 export function ChannelsSection() {
   return (
-    <section id="channels" className="bg-white py-20 border-b border-[#E2E8F0]">
+    <section id="channels" className="bg-white dark:bg-slate-900 py-12 border-b border-[#E2E8F0] dark:border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="max-w-2xl mx-auto text-center space-y-3">
+        <div className="max-w-2xl mx-auto text-center space-y-2">
           <div className="text-xs font-semibold uppercase tracking-wider text-[#2563EB]">
             Supported Channels
           </div>
-          <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-[#111827]">
+          <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-[#111827] dark:text-white">
             All Your Customer Channels. One Place to Manage.
           </h2>
-          <p className="text-base text-[#64748B]">
+          <p className="text-sm sm:text-base text-[#64748B] dark:text-slate-400">
             Connect your business communication channels and manage conversations from one
             centralized workspace.
           </p>
         </div>
 
-        <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
+        <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
           {CHANNELS.map((channel) => {
             const Icon = channel.icon;
             return (

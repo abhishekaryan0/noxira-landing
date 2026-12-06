@@ -62,8 +62,8 @@ export function FaqSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section id="faq" className="bg-white py-20 border-b border-[#E2E8F0]">
-      <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+    <section id="faq" className="bg-[#F8FAFC] dark:bg-slate-950 py-12 border-b border-[#E2E8F0] dark:border-slate-800">
+      <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 space-y-7">
         <div className="text-center space-y-3">
           <div className="text-xs font-semibold uppercase tracking-wider text-[#2563EB]">
             Frequently Asked Questions

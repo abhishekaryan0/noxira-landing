@@ -8,7 +8,7 @@ import { SectionBackdrop } from "./SectionBackdrop";
 export function FinalCtaAndFooter({ onOpenContact }: { onOpenContact: () => void }) {
   return (
     <>
-      <section className="relative bg-[#101D35] text-white py-20 overflow-hidden border-b border-white/10">
+      <section className="relative bg-[#101D35] text-white py-14 overflow-hidden border-b border-white/10">
         <SectionBackdrop variant="navy" />
         <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
           <h2 className="text-3xl sm:text-4xl font-bold tracking-tight">

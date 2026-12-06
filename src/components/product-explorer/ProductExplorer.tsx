@@ -89,19 +89,19 @@ export function ProductExplorer({
   return (
     <section
       id="product-explorer"
-      className="relative overflow-hidden bg-[#F8FAFC] dark:bg-slate-950 py-20 border-b border-[#E2E8F0] dark:border-slate-800"
+      className="relative overflow-hidden bg-[#F8FAFC] dark:bg-slate-950 py-12 border-b border-[#E2E8F0] dark:border-slate-800"
     >
       <SectionBackdrop variant="light" />
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-        <div className="max-w-3xl mx-auto text-center space-y-3">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-5">
+        <div className="max-w-3xl mx-auto text-center space-y-2">
           <div className="text-xs font-semibold uppercase tracking-wider text-[#2563EB]">
             Interactive Product Explorer
           </div>
           <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-[#111827] dark:text-white">
             Explore Everything You Can Do with Noxira
           </h2>
-          <p className="text-base text-[#64748B] dark:text-slate-400">
+          <p className="text-sm sm:text-base text-[#64748B] dark:text-slate-400">
             Explore the product, interact with its features and see how Noxira helps manage your
             entire customer communication workflow.
           </p>

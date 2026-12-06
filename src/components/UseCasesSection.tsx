@@ -48,8 +48,8 @@ const USE_CASES = [
 
 export function UseCasesSection() {
   return (
-    <section id="use-cases" className="bg-white py-20 border-b border-[#E2E8F0]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+    <section id="use-cases" className="bg-white dark:bg-slate-900 py-12 border-b border-[#E2E8F0] dark:border-slate-800">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
         <div className="max-w-2xl mx-auto text-center space-y-3">
           <div className="text-xs font-semibold uppercase tracking-wider text-[#0D9488]">
             Business Use Cases

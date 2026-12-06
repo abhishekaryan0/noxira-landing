@@ -57,7 +57,12 @@ export function Navbar({
     onSelectExplorerTab(tab);
     setPlatformOpen(false);
     setMobileOpen(false);
-    document.getElementById("product-explorer")?.scrollIntoView({ behavior: "smooth" });
+    const el = document.getElementById("product-explorer");
+    if (el) {
+      el.scrollIntoView({ behavior: "smooth" });
+    } else {
+      window.location.href = "/#product-explorer";
+    }
   };
 
   return (
@@ -69,7 +74,7 @@ export function Navbar({
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
-        <Link href="#top" className="flex items-center shrink-0" aria-label="Noxira Home">
+        <Link href="/#top" className="flex items-center shrink-0" aria-label="Noxira Home">
           <Image
             src={scrolled && !isDark ? "/brand/noxira-logo-light.png" : "/brand/noxira-logo-dark.png"}
             alt="Noxira – Powering Business Communication"
@@ -118,14 +123,14 @@ export function Navbar({
           </div>
 
           {[
-            { label: "Features", href: "#unified-inbox" },
-            { label: "Channels", href: "#channels" },
-            { label: "Solutions", href: "#use-cases" },
+            { label: "Features", href: "/#unified-inbox" },
+            { label: "Channels", href: "/#channels" },
+            { label: "Solutions", href: "/#use-cases" },
             ...(SITE_CONFIG.publicPricingEnabled
               ? [{ label: "Pricing", href: SITE_CONFIG.pricingUrl }]
               : []),
           ].map((link) => (
-            <a
+            <Link
               key={link.label}
               href={link.href}
               className={`text-sm font-medium transition-colors ${
@@ -135,7 +140,7 @@ export function Navbar({
               }`}
             >
               {link.label}
-            </a>
+            </Link>
           ))}
         </nav>
 
@@ -215,13 +220,13 @@ export function Navbar({
             Solutions
           </a>
           {SITE_CONFIG.publicPricingEnabled && (
-            <a
+            <Link
               href={SITE_CONFIG.pricingUrl}
               onClick={() => setMobileOpen(false)}
               className="block py-2 text-sm font-semibold text-[#111827] dark:text-slate-100"
             >
               Pricing
-            </a>
+            </Link>
           )}
           <div className="pt-3 border-t border-[#E2E8F0] dark:border-slate-800 flex flex-col gap-2">
             <button

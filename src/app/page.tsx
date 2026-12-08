@@ -12,14 +12,9 @@ import {
   HowNoxiraWorksSection,
   SecurityControlSection,
 } from "@/components/home/HomepageSections";
-import { HomeFaqSection } from "@/components/home/HomeFaqSection";
-import { HOME_FAQS } from "@/data/home-faqs";
+import { WhyChooseNoxiraSection } from "@/components/home/WhyChooseNoxiraSection";
 import { JsonLd } from "@/components/JsonLd";
-import {
-  buildFaqSchema,
-  buildPageMetadata,
-  buildSoftwareApplicationSchema,
-} from "@/lib/seo";
+import { buildPageMetadata, buildSoftwareApplicationSchema } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
   title: "Noxira | CPaaS & Omnichannel Business Communication Platform",
@@ -42,20 +37,17 @@ export default function LandingPage() {
   return (
     <>
       <JsonLd
-        data={[
-          buildSoftwareApplicationSchema({
-            featureList: [
-              "Unified Inbox",
-              "WhatsApp Business, Instagram Direct, Facebook Messenger, Telegram & Website Live Chat",
-              "Broadcasts & Campaigns",
-              "Team Management & Smart Conversation Routing",
-              "Contacts & CRM Segmentation",
-              "Automation & Saved Replies",
-              "Reports & Analytics",
-            ],
-          }),
-          buildFaqSchema(HOME_FAQS),
-        ]}
+        data={buildSoftwareApplicationSchema({
+          featureList: [
+            "Unified Inbox",
+            "WhatsApp Business, Instagram Direct, Facebook Messenger, Telegram & Website Live Chat",
+            "Broadcasts & Campaigns",
+            "Team Management & Smart Conversation Routing",
+            "Contacts & CRM Segmentation",
+            "Automation & Saved Replies",
+            "Reports & Analytics",
+          ],
+        })}
       />
       <LandingShell>
         {/* Section 2: Supported Communication Channels */}
@@ -76,8 +68,8 @@ export default function LandingPage() {
         <HowNoxiraWorksSection />
         {/* Section 10: Security and Workspace Control */}
         <SecurityControlSection />
-        {/* Section 11: Frequently Asked Questions */}
-        <HomeFaqSection />
+        {/* Section 11: Why Businesses Choose Noxira */}
+        <WhyChooseNoxiraSection />
       </LandingShell>
     </>
   );

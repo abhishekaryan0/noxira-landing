@@ -8,24 +8,23 @@ import { SectionBackdrop } from "./SectionBackdrop";
 export function FinalCtaAndFooter({ onOpenContact }: { onOpenContact: () => void }) {
   return (
     <>
-      <section className="relative bg-[#101D35] text-white py-14 overflow-hidden border-b border-white/10">
+      <section className="relative bg-[#101D35] text-white py-16 overflow-hidden border-b border-white/10">
         <SectionBackdrop variant="navy" />
         <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
           <h2 className="text-3xl sm:text-4xl font-bold tracking-tight">
-            Bring Every Customer Conversation Together.
+            Bring Your Business Conversations Together.
           </h2>
           <p className="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto">
-            Explore a smarter way to manage customer conversations, collaborate with teams and
-            organize business communication.
+            Give your team one place to connect, engage, and manage customer conversations.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3.5 pt-2">
-            <a
-              href="#product-explorer"
+            <Link
+              href="/product"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-[#2563EB] hover:bg-blue-700 text-white text-sm font-semibold transition-colors"
             >
               <span>Explore Noxira</span>
               <ArrowRight className="w-4 h-4" />
-            </a>
+            </Link>
             <a
               href={SITE_CONFIG.loginUrl}
               className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-white/10 hover:bg-white/15 border border-white/20 text-white text-sm font-semibold transition-colors"
@@ -37,7 +36,7 @@ export function FinalCtaAndFooter({ onOpenContact }: { onOpenContact: () => void
               onClick={onOpenContact}
               className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-white/10 hover:bg-white/15 border border-white/20 text-white text-sm font-semibold transition-colors"
             >
-              <span>Contact Us</span>
+              <span>Book a Demo</span>
             </button>
           </div>
         </div>
@@ -45,8 +44,8 @@ export function FinalCtaAndFooter({ onOpenContact }: { onOpenContact: () => void
 
       <footer className="bg-[#0B1527] text-slate-300 py-14">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-white/10">
-            <div className="md:col-span-5 space-y-3">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-12 gap-8 pb-10 border-b border-white/10">
+            <div className="col-span-2 sm:col-span-3 lg:col-span-4 space-y-3">
               <Image
                 src="/brand/noxira-logo-dark.png"
                 alt="Noxira – Powering Business Communication"
@@ -63,104 +62,59 @@ export function FinalCtaAndFooter({ onOpenContact }: { onOpenContact: () => void
               </p>
             </div>
 
-            <div className="md:col-span-3 space-y-3">
-              <div className="text-xs font-semibold uppercase tracking-wider text-white">
-                Platform
-              </div>
+            <div className="lg:col-span-2 space-y-3">
+              <div className="text-xs font-semibold uppercase tracking-wider text-white">Product</div>
               <ul className="space-y-2 text-sm">
-                <li>
-                  <Link href="/#unified-inbox" className="hover:text-white transition-colors">
-                    Unified Inbox
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/#channels" className="hover:text-white transition-colors">
-                    Channels
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/#team-collaboration" className="hover:text-white transition-colors">
-                    Team Management
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/#campaigns" className="hover:text-white transition-colors">
-                    Broadcast
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/#automation" className="hover:text-white transition-colors">
-                    Automation
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/#website-chat" className="hover:text-white transition-colors">
-                    Website Chat
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/#analytics" className="hover:text-white transition-colors">
-                    Analytics
-                  </Link>
-                </li>
+                <li><Link href="/product/unified-inbox" className="hover:text-white">Unified Inbox</Link></li>
+                <li><Link href="/product/social-messaging" className="hover:text-white">Social Messaging</Link></li>
+                <li><Link href="/product/team-management" className="hover:text-white">Team Management</Link></li>
+                <li><Link href="/product/contacts" className="hover:text-white">Contacts &amp; CRM</Link></li>
+                <li><Link href="/product/broadcasts" className="hover:text-white">Broadcasts</Link></li>
+                <li><Link href="/product/automation" className="hover:text-white">Automation</Link></li>
+                <li><Link href="/product/live-chat" className="hover:text-white">Live Chat</Link></li>
+                <li><Link href="/product/analytics" className="hover:text-white">Analytics</Link></li>
               </ul>
             </div>
 
-            <div className="md:col-span-2 space-y-3">
-              <div className="text-xs font-semibold uppercase tracking-wider text-white">
-                Company
-              </div>
+            <div className="lg:col-span-2 space-y-3">
+              <div className="text-xs font-semibold uppercase tracking-wider text-white">Channels</div>
               <ul className="space-y-2 text-sm">
-                <li>
-                  <Link href="/about" className="hover:text-white transition-colors">
-                    About
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/pricing" className="hover:text-white transition-colors">
-                    Pricing
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/faq" className="hover:text-white transition-colors">
-                    FAQ
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/contact" className="hover:text-white transition-colors">
-                    Contact
-                  </Link>
-                </li>
-                <li>
-                  <a href={SITE_CONFIG.loginUrl} className="hover:text-white transition-colors">
-                    Login
-                  </a>
-                </li>
+                <li><Link href="/channels/whatsapp" className="hover:text-white">WhatsApp</Link></li>
+                <li><Link href="/channels/instagram" className="hover:text-white">Instagram</Link></li>
+                <li><Link href="/channels/facebook-messenger" className="hover:text-white">Facebook Messenger</Link></li>
+                <li><Link href="/channels/telegram" className="hover:text-white">Telegram</Link></li>
+                <li><Link href="/channels/website-chat" className="hover:text-white">Website Live Chat</Link></li>
               </ul>
             </div>
 
-            <div className="md:col-span-2 space-y-3">
-              <div className="text-xs font-semibold uppercase tracking-wider text-white">
-                Legal
-              </div>
+            <div className="lg:col-span-2 space-y-3">
+              <div className="text-xs font-semibold uppercase tracking-wider text-white">Solutions</div>
               <ul className="space-y-2 text-sm">
-                <li>
-                  <Link href="/privacy" className="hover:text-white transition-colors">
-                    Privacy Policy
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/terms" className="hover:text-white transition-colors">
-                    Terms of Service
-                  </Link>
-                </li>
+                <li><Link href="/solutions/small-business" className="hover:text-white">Small Businesses</Link></li>
+                <li><Link href="/solutions/agencies" className="hover:text-white">Agencies</Link></li>
+                <li><Link href="/solutions/ecommerce" className="hover:text-white">Ecommerce</Link></li>
+                <li><Link href="/solutions/customer-support" className="hover:text-white">Customer Support</Link></li>
+                <li><Link href="/solutions/marketing-teams" className="hover:text-white">Marketing Teams</Link></li>
+              </ul>
+            </div>
+
+            <div className="lg:col-span-2 space-y-3">
+              <div className="text-xs font-semibold uppercase tracking-wider text-white">Company &amp; Legal</div>
+              <ul className="space-y-2 text-sm">
+                <li><Link href="/about" className="hover:text-white">About</Link></li>
+                <li><Link href="/pricing" className="hover:text-white">Pricing</Link></li>
+                <li><Link href="/contact" className="hover:text-white">Contact</Link></li>
+                <li><Link href="/resources/guides" className="hover:text-white">Guides</Link></li>
+                <li><Link href="/resources/help-center" className="hover:text-white">Help Center</Link></li>
+                <li><Link href="/privacy" className="hover:text-white">Privacy Policy</Link></li>
+                <li><Link href="/terms" className="hover:text-white">Terms of Service</Link></li>
               </ul>
             </div>
           </div>
 
-          <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
-            <span>© 2026 Noxira. All rights reserved.</span>
-            <span>Powering Business Communication</span>
+          <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+            <div>&copy; {new Date().getFullYear()} Noxira. All rights reserved.</div>
+            <div>Independent omnichannel business communication platform.</div>
           </div>
         </div>
       </footer>

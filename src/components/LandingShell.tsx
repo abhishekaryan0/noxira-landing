@@ -17,6 +17,7 @@ export function LandingShell({ children }: { children: React.ReactNode }) {
       <Navbar
         onOpenContact={() => setContactOpen(true)}
         onSelectExplorerTab={(tab) => setExplorerTab(tab)}
+        darkHeaderAtTop
       />
       <main className="flex-1">
         <HeroSection />

@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Link from "next/link";
 import {
   ArrowRight,
   Send,
@@ -103,22 +104,27 @@ export function HeroSection() {
           </h1>
 
           <p className="text-base text-slate-300 leading-relaxed">
-            Bring WhatsApp, Facebook Messenger, Instagram, Telegram and website live chat together
-            in one powerful workspace. Manage conversations, teams, campaigns and customer
-            relationships from one platform.
+            Connect your messaging channels, bring every conversation together, and empower your
+            team to engage customers from one intelligent workspace.
           </p>
 
           <div className="flex flex-wrap items-center gap-3.5 pt-1">
-            <a
-              href="#product-explorer"
+            <Link
+              href="/product"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-[#2563EB] hover:bg-blue-700 text-white text-sm font-semibold transition-colors"
             >
-              <span>Explore Product</span>
+              <span>Explore the Platform</span>
               <ArrowRight className="w-4 h-4" />
+            </Link>
+            <a
+              href="#channels"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-white/10 hover:bg-white/15 border border-white/20 text-white text-sm font-semibold transition-colors"
+            >
+              <span>View Features</span>
             </a>
             <a
               href={SITE_CONFIG.loginUrl}
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-white/10 hover:bg-white/15 border border-white/20 text-white text-sm font-semibold transition-colors"
+              className="inline-flex items-center gap-2 px-5 py-3 rounded-lg text-slate-200 hover:text-white text-sm font-medium transition-colors"
             >
               <span>Login</span>
             </a>

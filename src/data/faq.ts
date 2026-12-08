@@ -10,11 +10,11 @@ export const FAQS: FaqItem[] = [
   },
   {
     q: "Which channels can I connect?",
-    a: "Noxira supports WhatsApp Business, Facebook Messenger, Instagram, Telegram, and Website Live Chat widgets.",
+    a: "Noxira supports WhatsApp Business, Facebook Messenger, Instagram, Telegram Bots (with multi-bot support), Personal Telegram Accounts (MTProto), and Website Live Chat widgets.",
   },
   {
     q: "Can I connect multiple social accounts?",
-    a: "Yes. Organizations can connect multiple independent accounts per platform — such as multiple Facebook Pages, multiple Instagram professional accounts, and multiple WhatsApp Business phone numbers.",
+    a: "Yes. Organizations can connect multiple independent accounts per platform — such as multiple Facebook Pages, multiple Instagram professional accounts, multiple WhatsApp Business phone numbers, multiple Telegram Bots, and personal Telegram accounts.",
   },
   {
     q: "Can multiple teams use the same account?",

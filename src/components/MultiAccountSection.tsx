@@ -1,6 +1,6 @@
 import React from "react";
 import { CheckCircle2, Star, Users, GitBranch } from "lucide-react";
-import { WhatsAppIcon, MessengerIcon, InstagramIcon } from "./ChannelIcons";
+import { WhatsAppIcon, MessengerIcon, InstagramIcon, TelegramIcon } from "./ChannelIcons";
 
 const SAMPLE_ACCOUNTS = [
   {
@@ -53,6 +53,26 @@ const SAMPLE_ACCOUNTS = [
     icon: WhatsAppIcon,
     badgeClass: "bg-[#E8F8EE] text-[#128C7E]",
   },
+  {
+    platform: "Telegram Bot",
+    name: "Support & Order Bots",
+    handle: "@NoxiraSupportBot",
+    teams: ["Customer Support"],
+    defaultTeam: "Customer Support",
+    routing: "Balanced",
+    icon: TelegramIcon,
+    badgeClass: "bg-sky-50 text-[#0088cc]",
+  },
+  {
+    platform: "Telegram Personal",
+    name: "Founder Telegram",
+    handle: "+91 98XXX XX410",
+    teams: ["Sales Team"],
+    defaultTeam: "Sales Team",
+    routing: "Manual Queue",
+    icon: TelegramIcon,
+    badgeClass: "bg-sky-50 text-[#2AABEE]",
+  },
 ];
 
 export function MultiAccountSection() {
@@ -70,7 +90,7 @@ export function MultiAccountSection() {
                 </div>
               </div>
               <span className="text-xs font-semibold px-2.5 py-1 rounded-md bg-white border border-[#E2E8F0] text-[#111827]">
-                5 Active Accounts
+                {SAMPLE_ACCOUNTS.length} Active Accounts
               </span>
             </div>
 

@@ -98,4 +98,16 @@ export const INITIAL_DEMO_CHANNELS: DemoChannelAccount[] = [
     routingStrategy: "Balanced",
     connectedDate: "14 Feb 2026",
   },
+  {
+    id: "ch-tg-2",
+    platform: "telegram",
+    platformLabel: "Telegram Personal",
+    name: "Telegram – Personal Account",
+    identifier: "+91 98XXX XX410",
+    status: "Connected",
+    assignedTeams: ["Sales"],
+    defaultRoutingTeam: "Sales",
+    routingStrategy: "Manual",
+    connectedDate: "07 Dec 2026",
+  },
 ];

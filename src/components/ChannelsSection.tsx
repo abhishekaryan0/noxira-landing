@@ -30,11 +30,20 @@ const CHANNELS = [
     iconWrap: "bg-pink-50 text-pink-600",
   },
   {
-    name: "Telegram",
+    name: "Telegram Bot",
+    badge: "New",
     description:
-      "Link Telegram bots to receive and answer customer messages alongside your other messaging channels.",
+      "Connect multiple BotFather bots with dedicated webhooks, team routing, and automated support flows.",
     icon: TelegramIcon,
     iconWrap: "bg-sky-50 text-[#0088cc]",
+  },
+  {
+    name: "Telegram Personal Account",
+    badge: "New",
+    description:
+      "Sign in securely with your personal Telegram phone number (MTProto) to sync 1:1 chats directly into your inbox.",
+    icon: TelegramIcon,
+    iconWrap: "bg-sky-50 text-[#2AABEE]",
   },
   {
     name: "Website Live Chat",
@@ -62,7 +71,7 @@ export function ChannelsSection() {
           </p>
         </div>
 
-        <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+        <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {CHANNELS.map((channel) => {
             const Icon = channel.icon;
             return (
@@ -71,10 +80,17 @@ export function ChannelsSection() {
                 className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-5 hover:border-blue-300 transition-colors flex flex-col justify-between"
               >
                 <div>
-                  <div
-                    className={`w-11 h-11 rounded-lg flex items-center justify-center mb-4 ${channel.iconWrap}`}
-                  >
-                    <Icon className="w-5 h-5" />
+                  <div className="flex items-start justify-between gap-2 mb-4">
+                    <div
+                      className={`w-11 h-11 rounded-lg flex items-center justify-center ${channel.iconWrap}`}
+                    >
+                      <Icon className="w-5 h-5" />
+                    </div>
+                    {"badge" in channel && channel.badge && (
+                      <span className="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-blue-50 text-[#2563EB] border border-blue-200">
+                        {channel.badge}
+                      </span>
+                    )}
                   </div>
                   <h3 className="text-base font-semibold text-[#111827]">{channel.name}</h3>
                   <p className="mt-2 text-sm text-[#64748B] leading-relaxed">

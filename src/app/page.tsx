@@ -2,11 +2,24 @@ import React from "react";
 import type { Metadata } from "next";
 import { LandingShell } from "@/components/LandingShell";
 import { ChannelsSection } from "@/components/ChannelsSection";
-import { CoreCapabilitiesSection } from "@/components/CoreCapabilitiesSection";
-import { BenefitsAndWorkflowSection } from "@/components/BenefitsAndWorkflowSection";
 import { UseCasesSection } from "@/components/UseCasesSection";
+import {
+  ChallengesSection,
+  CoreFeaturesSection,
+  WorkflowDiagramSection,
+  BroadcastsShowcaseSection,
+  TeamCollaborationHomeSection,
+  HowNoxiraWorksSection,
+  SecurityControlSection,
+} from "@/components/home/HomepageSections";
+import { HomeFaqSection } from "@/components/home/HomeFaqSection";
+import { HOME_FAQS } from "@/data/home-faqs";
 import { JsonLd } from "@/components/JsonLd";
-import { buildPageMetadata, buildSoftwareApplicationSchema } from "@/lib/seo";
+import {
+  buildFaqSchema,
+  buildPageMetadata,
+  buildSoftwareApplicationSchema,
+} from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
   title: "Noxira | CPaaS & Omnichannel Business Communication Platform",
@@ -29,23 +42,42 @@ export default function LandingPage() {
   return (
     <>
       <JsonLd
-        data={buildSoftwareApplicationSchema({
-          featureList: [
-            "3-Panel Unified Omnichannel Inbox",
-            "WhatsApp Business, Instagram Direct, Facebook Messenger, Telegram & Website Live Chat",
-            "Segmented Broadcast Campaigns",
-            "Team Management & Smart Conversation Routing",
-            "Contacts & CRM Segmentation",
-            "Saved Replies & Chat Widget Automation",
-            "Messaging & Team Workload Analytics",
-          ],
-        })}
+        data={[
+          buildSoftwareApplicationSchema({
+            featureList: [
+              "Unified Inbox",
+              "WhatsApp Business, Instagram Direct, Facebook Messenger, Telegram & Website Live Chat",
+              "Broadcasts & Campaigns",
+              "Team Management & Smart Conversation Routing",
+              "Contacts & CRM Segmentation",
+              "Automation & Saved Replies",
+              "Reports & Analytics",
+            ],
+          }),
+          buildFaqSchema(HOME_FAQS),
+        ]}
       />
       <LandingShell>
+        {/* Section 2: Supported Communication Channels */}
         <ChannelsSection />
-        <CoreCapabilitiesSection />
-        <BenefitsAndWorkflowSection />
+        {/* Section 3: Business Communication Challenges */}
+        <ChallengesSection />
+        {/* Section 4: Core Platform Features */}
+        <CoreFeaturesSection />
+        {/* Section 5: How Noxira Connects Your Communication Workflow */}
+        <WorkflowDiagramSection />
+        {/* Section 6: Business Broadcasts and Campaign Management */}
+        <BroadcastsShowcaseSection />
+        {/* Section 7: Team Collaboration */}
+        <TeamCollaborationHomeSection />
+        {/* Section 8: Solutions for Different Businesses */}
         <UseCasesSection />
+        {/* Section 9: How Noxira Works */}
+        <HowNoxiraWorksSection />
+        {/* Section 10: Security and Workspace Control */}
+        <SecurityControlSection />
+        {/* Section 11: Frequently Asked Questions */}
+        <HomeFaqSection />
       </LandingShell>
     </>
   );

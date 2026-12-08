@@ -37,7 +37,7 @@ export function HeroSection() {
               <ArrowRight className="w-4 h-4" />
             </Link>
             <a
-              href="#channels"
+              href="#features"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-white/10 hover:bg-white/15 border border-white/20 text-white text-sm font-semibold transition-colors"
             >
               <span>View Features</span>

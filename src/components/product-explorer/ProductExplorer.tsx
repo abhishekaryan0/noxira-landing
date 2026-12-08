@@ -89,21 +89,20 @@ export function ProductExplorer({
   return (
     <section
       id="product-explorer"
-      className="relative overflow-hidden bg-[#F8FAFC] dark:bg-slate-950 py-8 border-b border-[#E2E8F0] dark:border-slate-800"
+      className="relative overflow-hidden bg-[#F8FAFC] dark:bg-slate-950 py-6 sm:py-8 border-b border-[#E2E8F0] dark:border-slate-800"
     >
       <SectionBackdrop variant="light" />
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
-        <div className="max-w-3xl mx-auto text-center space-y-1.5">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-3.5">
+        <div className="max-w-3xl mx-auto text-center space-y-1">
           <div className="text-xs font-semibold uppercase tracking-wider text-[#2563EB]">
             Interactive Product Explorer
           </div>
           <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-[#111827] dark:text-white">
             Explore Everything You Can Do with Noxira
           </h2>
-          <p className="text-sm sm:text-base text-[#64748B] dark:text-slate-400">
-            Explore the product, interact with its features and see how Noxira helps manage your
-            entire customer communication workflow.
+          <p className="text-xs sm:text-sm text-[#64748B] dark:text-slate-400">
+            Switch between modules below to inspect the Noxira workspace using isolated sample data.
           </p>
         </div>
 
@@ -111,7 +110,7 @@ export function ProductExplorer({
         <div
           role="tablist"
           aria-label="Noxira product modules"
-          className="flex items-center gap-2 overflow-x-auto pb-2 lg:flex-wrap lg:justify-center"
+          className="flex items-center gap-1.5 overflow-x-auto pb-1 lg:flex-wrap lg:justify-center"
         >
           {EXPLORER_TABS.map((tab) => {
             const Icon = tab.icon;
@@ -123,7 +122,7 @@ export function ProductExplorer({
                 type="button"
                 aria-selected={active}
                 onClick={() => onSelectTab(tab.id)}
-                className={`inline-flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs font-semibold border transition-colors shrink-0 ${
+                className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold border transition-colors shrink-0 ${
                   active
                     ? "bg-[#101D35] dark:bg-[#2563EB] text-white border-[#101D35] dark:border-[#2563EB] shadow-sm"
                     : "bg-white dark:bg-slate-900 text-[#64748B] dark:text-slate-300 border-[#E2E8F0] dark:border-slate-800 hover:text-[#111827] dark:hover:text-white hover:border-slate-300"

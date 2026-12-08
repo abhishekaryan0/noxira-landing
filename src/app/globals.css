@@ -41,3 +41,39 @@ html.dark body {
   background-color: #0b1120;
   color: #f8fafc;
 }
+
+@keyframes hubFloatSlow {
+  0%, 100% {
+    transform: translate(-50%, -50%) translateY(0px);
+  }
+  50% {
+    transform: translate(-50%, -50%) translateY(-5px);
+  }
+}
+
+@keyframes hubPulseRing {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.45;
+  }
+  50% {
+    transform: scale(1.06);
+    opacity: 0.75;
+  }
+}
+
+.hub-float-a {
+  animation: hubFloatSlow 6s ease-in-out infinite;
+}
+
+.hub-float-b {
+  animation: hubFloatSlow 7.2s ease-in-out infinite 1.2s;
+}
+
+.hub-float-c {
+  animation: hubFloatSlow 6.6s ease-in-out infinite 2.4s;
+}
+
+.hub-pulse-ring {
+  animation: hubPulseRing 4.5s ease-in-out infinite;
+}

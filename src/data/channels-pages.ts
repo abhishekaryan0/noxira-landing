@@ -5,11 +5,14 @@ export interface ChannelPageSpec {
   description: string;
   seoTitle: string;
   seoDescription: string;
+  keywords: string[];
   whatItDoes: string;
   howToConnect: string[];
   incomingAndReply: string;
   inboxIntegration: string;
   prerequisites: string[];
+  faqs: Array<{ question: string; answer: string }>;
+  relatedLinks: Array<{ label: string; href: string }>;
   telegramModes?: {
     personal: {
       title: string;
@@ -31,9 +34,16 @@ export const CHANNEL_PAGES: Record<string, ChannelPageSpec> = {
     headline: "Connect WhatsApp Business Numbers to One Shared Team Inbox.",
     description:
       "Manage customer conversations across one or more WhatsApp Business phone numbers with team assignment, saved replies, and contact context.",
-    seoTitle: "WhatsApp Business Integration | Noxira",
+    seoTitle: "WhatsApp Business Messaging Platform & Shared Inbox",
     seoDescription:
-      "Connect WhatsApp Business numbers to Noxira's Unified Inbox with team routing, multi-number support, and contact history.",
+      "Connect WhatsApp Business numbers to Noxira's Unified Inbox with team routing, multi-number support, segmented broadcasts, and contact history.",
+    keywords: [
+      "WhatsApp Business messaging platform",
+      "WhatsApp shared inbox",
+      "WhatsApp team inbox",
+      "WhatsApp Business integration",
+      "WhatsApp broadcast platform",
+    ],
     whatItDoes:
       "Noxira links your WhatsApp Business accounts so incoming customer messages appear inside the Unified Inbox and authorized agents can reply from one centralized workspace.",
     howToConnect: [
@@ -49,6 +59,30 @@ export const CHANNEL_PAGES: Record<string, ChannelPageSpec> = {
       "Active WhatsApp Business API / Meta Cloud API configuration",
       "WhatsApp channel entitlement enabled on your workspace subscription plan",
       "Messaging usage charges for metered WhatsApp sends are tracked separately in your Communication Wallet",
+      "Outbound WhatsApp messages outside active customer care windows and broadcasts must follow Meta's official template approval and customer opt-in policies",
+    ],
+    faqs: [
+      {
+        question: "Can multiple agents reply from the same WhatsApp Business number?",
+        answer:
+          "Yes. Once connected to Noxira, authorized team members can handle incoming WhatsApp conversations concurrently inside the Unified Inbox using assignment, internal notes, and saved replies.",
+      },
+      {
+        question: "Can I connect more than one WhatsApp Business number?",
+        answer:
+          "Yes, subject to your subscription plan's channel limits. Each connected number can be mapped to specific teams with its own routing strategy.",
+      },
+      {
+        question: "Does Noxira support unrestricted bulk WhatsApp messaging?",
+        answer:
+          "No. Noxira enforces customer consent flags (opt-in / DND) and requires adherence to official WhatsApp Business / Meta Cloud API messaging policies and approved templates.",
+      },
+    ],
+    relatedLinks: [
+      { label: "Unified Inbox", href: "/product/unified-inbox" },
+      { label: "Broadcasts & Campaigns", href: "/product/broadcasts" },
+      { label: "Team Management", href: "/product/team-management" },
+      { label: "Omnichannel Communication", href: "/omnichannel-communication" },
     ],
   },
   instagram: {
@@ -57,9 +91,15 @@ export const CHANNEL_PAGES: Record<string, ChannelPageSpec> = {
     headline: "Handle Instagram Direct Messages Across Brand Accounts.",
     description:
       "Bring Instagram Business DMs into Noxira's Unified Inbox so support and sales teams never miss customer inquiries.",
-    seoTitle: "Instagram Direct Messaging Integration | Noxira",
+    seoTitle: "Instagram Direct Messaging Management & Shared Inbox",
     seoDescription:
-      "Connect multiple Instagram Business accounts to Noxira and manage Direct messages alongside WhatsApp, Messenger, and Telegram.",
+      "Connect multiple Instagram Business accounts to Noxira and manage Direct messages alongside WhatsApp, Messenger, and Telegram in one shared inbox.",
+    keywords: [
+      "Instagram Direct messaging management",
+      "Instagram business inbox",
+      "social messaging management platform",
+      "Instagram DM team inbox",
+    ],
     whatItDoes:
       "Noxira connects your professional Instagram accounts to route Direct messages into team-managed queues without sharing Instagram account passwords with agents.",
     howToConnect: [
@@ -75,6 +115,24 @@ export const CHANNEL_PAGES: Record<string, ChannelPageSpec> = {
       "Professional / Business Instagram account",
       "Instagram channel entitlement included in your active Noxira plan",
     ],
+    faqs: [
+      {
+        question: "Do team members need my Instagram password to reply to DMs?",
+        answer:
+          "No. Agents reply inside Noxira's Unified Inbox using role-based workspace permissions, so you never share Instagram login credentials.",
+      },
+      {
+        question: "Can we connect multiple Instagram accounts for different brands?",
+        answer:
+          "Yes. Within your plan's channel allowance, you can connect multiple Instagram accounts and route each one to its dedicated team.",
+      },
+    ],
+    relatedLinks: [
+      { label: "Social Messaging", href: "/product/social-messaging" },
+      { label: "Unified Inbox", href: "/product/unified-inbox" },
+      { label: "Solutions for Ecommerce", href: "/solutions/ecommerce" },
+      { label: "Solutions for Agencies", href: "/solutions/agencies" },
+    ],
   },
   "facebook-messenger": {
     slug: "facebook-messenger",
@@ -82,9 +140,15 @@ export const CHANNEL_PAGES: Record<string, ChannelPageSpec> = {
     headline: "Route Facebook Page Conversations Straight to Your Teams.",
     description:
       "Connect one or multiple Facebook Pages independently and manage Messenger inquiries from one organized inbox.",
-    seoTitle: "Facebook Messenger Integration | Noxira",
+    seoTitle: "Facebook Messenger Business Inbox & Team Routing",
     seoDescription:
-      "Connect multiple Facebook Pages to Noxira's Unified Inbox with team access controls and automated routing.",
+      "Connect multiple Facebook Pages to Noxira's Unified Inbox with team access controls, internal notes, and automated conversation routing.",
+    keywords: [
+      "Facebook Messenger business inbox",
+      "Facebook Page messaging software",
+      "omnichannel customer communication",
+      "Messenger team inbox",
+    ],
     whatItDoes:
       "Noxira connects your Facebook Pages so customer inquiries sent through Messenger flow into one shared workspace with clear page attribution.",
     howToConnect: [
@@ -100,6 +164,24 @@ export const CHANNEL_PAGES: Record<string, ChannelPageSpec> = {
       "Active Facebook Page with Messenger enabled",
       "Facebook Messenger channel entitlement on your workspace plan",
     ],
+    faqs: [
+      {
+        question: "How does Noxira handle multiple Facebook Pages?",
+        answer:
+          "Each connected Facebook Page retains its own channel identity, team access controls, and routing rules so replies always send from the exact Page the customer messaged.",
+      },
+      {
+        question: "Can Messenger chats be assigned automatically to agents?",
+        answer:
+          "Yes. You can configure Manual, Round Robin, or Balanced workload routing per connected Facebook Page.",
+      },
+    ],
+    relatedLinks: [
+      { label: "Unified Inbox", href: "/product/unified-inbox" },
+      { label: "Team Management", href: "/product/team-management" },
+      { label: "Automation", href: "/product/automation" },
+      { label: "Omnichannel Communication", href: "/omnichannel-communication" },
+    ],
   },
   telegram: {
     slug: "telegram",
@@ -107,9 +189,15 @@ export const CHANNEL_PAGES: Record<string, ChannelPageSpec> = {
     headline: "Two Independent Ways to Connect Telegram in Noxira.",
     description:
       "Choose between connecting a Personal Telegram Account via MTProto or connecting multiple Telegram Bots via BotFather tokens and dedicated HTTPS webhooks.",
-    seoTitle: "Telegram Bot & Personal Account Integration | Noxira",
+    seoTitle: "Telegram Bot & Personal Account (MTProto) Integration",
     seoDescription:
-      "Connect Personal Telegram Accounts (MTProto) and multiple Telegram Bots (BotFather API) to Noxira's Unified Inbox.",
+      "Connect Personal Telegram Accounts via MTProto and multiple Telegram Bots via BotFather API and HTTPS webhooks to Noxira's Unified Inbox.",
+    keywords: [
+      "Telegram business messaging",
+      "Telegram Bot shared inbox",
+      "Telegram MTProto business inbox",
+      "multi-bot Telegram management",
+    ],
     whatItDoes:
       "Noxira supports two distinct Telegram connection architectures—Personal Telegram Accounts and Telegram Bots—kept completely separate at the authorization and transport layer while sharing the same Unified Inbox.",
     howToConnect: [
@@ -150,6 +238,24 @@ export const CHANNEL_PAGES: Record<string, ChannelPageSpec> = {
         ],
       },
     },
+    faqs: [
+      {
+        question: "What is the difference between Telegram Personal Account and Telegram Bot in Noxira?",
+        answer:
+          "A Telegram Personal Account connects via MTProto using phone verification and syncs private 1:1 chats. A Telegram Bot connects via an official BotFather token and dedicated HTTPS webhook, and can only message users who have started the bot.",
+      },
+      {
+        question: "Can I connect multiple Telegram Bots in one workspace?",
+        answer:
+          "Yes. Noxira supports multi-bot connections per workspace, each with its own webhook URL, secret token, team permissions, and isolated conversation identity.",
+      },
+    ],
+    relatedLinks: [
+      { label: "Unified Inbox", href: "/product/unified-inbox" },
+      { label: "Social Messaging", href: "/product/social-messaging" },
+      { label: "Implementation Guides", href: "/resources/guides" },
+      { label: "Business Messaging", href: "/business-messaging" },
+    ],
   },
   "website-chat": {
     slug: "website-chat",
@@ -157,9 +263,15 @@ export const CHANNEL_PAGES: Record<string, ChannelPageSpec> = {
     headline: "Engage Website Visitors Directly From Your Unified Inbox.",
     description:
       "Embed a branded chat widget on your website with welcome messages, offline handling, and pre-chat visitor fields.",
-    seoTitle: "Website Live Chat Widget Integration | Noxira",
+    seoTitle: "Website Live Chat Widget for Customer Conversations",
     seoDescription:
-      "Add a customizable live chat widget to your website and manage visitor conversations in Noxira's Unified Inbox.",
+      "Add a customizable live chat widget to your website with pre-chat fields and manage visitor conversations in Noxira's Unified Inbox.",
+    keywords: [
+      "website live chat widget",
+      "website live chat software",
+      "live chat omnichannel inbox",
+      "customer chat widget",
+    ],
     whatItDoes:
       "Noxira provides a customizable Website Chat Widget that captures visitor questions on your website and streams them into the same Unified Inbox used for social channels.",
     howToConnect: [
@@ -174,6 +286,24 @@ export const CHANNEL_PAGES: Record<string, ChannelPageSpec> = {
     prerequisites: [
       "Website widget entitlement enabled on your Noxira plan",
       "Configured allowed website origin domains for the widget embed",
+    ],
+    faqs: [
+      {
+        question: "Can I restrict which domains are allowed to load the chat widget?",
+        answer:
+          "Yes. Each Website Chat Widget in Noxira lets you configure allowed origin domains along with custom colors, welcome greetings, and offline messages.",
+      },
+      {
+        question: "Do website chat messages go into the same inbox as WhatsApp and Instagram?",
+        answer:
+          "Yes. Website Live Chat threads appear in the exact same 3-panel Unified Inbox with full team routing, internal notes, and contact profiles.",
+      },
+    ],
+    relatedLinks: [
+      { label: "Website Live Chat Product", href: "/product/live-chat" },
+      { label: "Unified Inbox", href: "/product/unified-inbox" },
+      { label: "Automation", href: "/product/automation" },
+      { label: "CPaaS Platform", href: "/cpaas-platform" },
     ],
   },
 };

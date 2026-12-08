@@ -187,6 +187,56 @@ export function ChannelDetailClient({ spec }: { spec: ChannelPageSpec }) {
           </div>
         </div>
       </section>
+
+      {/* Channel FAQs & Related Internal Links */}
+      <section className="bg-[#F8FAFC] dark:bg-slate-950 py-14 border-b border-[#E2E8F0] dark:border-slate-800">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+          {spec.faqs && spec.faqs.length > 0 && (
+            <div className="space-y-5">
+              <div className="space-y-1">
+                <div className="text-xs font-semibold uppercase tracking-wider text-[#2563EB]">
+                  Common Questions
+                </div>
+                <h2 className="text-2xl font-bold text-[#111827] dark:text-white">
+                  {spec.name} Integration FAQs
+                </h2>
+              </div>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                {spec.faqs.map((faq) => (
+                  <div
+                    key={faq.question}
+                    className="rounded-xl border border-[#E2E8F0] dark:border-slate-800 bg-white dark:bg-slate-900 p-5 space-y-2"
+                  >
+                    <h3 className="text-sm font-bold text-[#111827] dark:text-white">
+                      {faq.question}
+                    </h3>
+                    <p className="text-xs text-[#64748B] dark:text-slate-400 leading-relaxed">
+                      {faq.answer}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {spec.relatedLinks && spec.relatedLinks.length > 0 && (
+            <div className="flex flex-wrap items-center gap-3 pt-2">
+              <span className="text-xs font-semibold text-[#64748B] dark:text-slate-400">
+                Related platform capabilities:
+              </span>
+              {spec.relatedLinks.map((lnk) => (
+                <Link
+                  key={lnk.href}
+                  href={lnk.href}
+                  className="text-xs font-semibold text-[#2563EB] hover:underline"
+                >
+                  {lnk.label}
+                </Link>
+              ))}
+            </div>
+          )}
+        </div>
+      </section>
     </SiteLayout>
   );
 }

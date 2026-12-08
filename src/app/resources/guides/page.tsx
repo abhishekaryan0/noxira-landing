@@ -2,13 +2,21 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, BookOpen } from "lucide-react";
 import { SiteLayout } from "@/components/SiteLayout";
+import { JsonLd } from "@/components/JsonLd";
+import { buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Implementation Guides | Noxira Resources",
+export const metadata: Metadata = buildPageMetadata({
+  title: "Implementation Guides — Channels, Routing & Broadcast Setup",
   description:
-    "Step-by-step setup guides for connecting WhatsApp, Telegram Personal Accounts, Telegram Bots, Website Live Chat, and team routing in Noxira.",
-  alternates: { canonical: "/resources/guides" },
-};
+    "Step-by-step setup guides for connecting WhatsApp Business, Telegram Personal Accounts, Telegram Bots, Website Live Chat, and team routing in Noxira.",
+  path: "/resources/guides",
+  keywords: [
+    "Noxira implementation guides",
+    "WhatsApp Business setup guide",
+    "Telegram MTProto setup",
+    "Telegram BotFather setup",
+  ],
+});
 
 const GUIDES = [
   {

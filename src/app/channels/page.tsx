@@ -3,17 +3,31 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { SiteLayout } from "@/components/SiteLayout";
 import { CHANNEL_MENU_ITEMS } from "@/lib/navigation";
+import { JsonLd } from "@/components/JsonLd";
+import { buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Supported Messaging Channels | Noxira",
+export const metadata: Metadata = buildPageMetadata({
+  title: "Supported Messaging Channels — WhatsApp, Instagram, Messenger, Telegram & Live Chat",
   description:
     "Connect WhatsApp Business, Instagram Direct, Facebook Messenger, Telegram (Bot & Personal Account), and Website Live Chat into one Unified Inbox.",
-  alternates: { canonical: "/channels" },
-};
+  path: "/channels",
+  keywords: [
+    "omnichannel messaging channels",
+    "WhatsApp Business integration",
+    "Telegram Bot and MTProto",
+    "Instagram Direct and Messenger inbox",
+  ],
+});
 
 export default function ChannelsOverviewPage() {
   return (
     <SiteLayout>
+      <JsonLd
+        data={buildBreadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Channels", path: "/channels" },
+        ])}
+      />
       <section className="bg-white dark:bg-slate-900 pt-14 pb-12 border-b border-[#E2E8F0] dark:border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 max-w-3xl space-y-4">
           <div className="text-xs font-semibold uppercase tracking-wider text-[#2563EB]">

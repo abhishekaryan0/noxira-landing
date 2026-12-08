@@ -166,13 +166,37 @@ export const SOLUTIONS_MENU_ITEMS: NavItem[] = [
     href: "/solutions/marketing-teams",
     icon: Megaphone,
   },
+  {
+    title: "Sales Teams",
+    description: "Route inbound leads across channels and manage follow-ups in one inbox.",
+    href: "/solutions/sales-teams",
+    icon: Briefcase,
+  },
 ];
 
 export const RESOURCES_MENU_ITEMS: NavItem[] = [
   {
+    title: "Resources Hub",
+    description: "Browse blog articles, setup guides, glossary terms, and FAQs.",
+    href: "/resources",
+    icon: BookOpen,
+  },
+  {
+    title: "Editorial Blog",
+    description: "Guides on CPaaS, omnichannel communication, and WhatsApp broadcasts.",
+    href: "/resources/blog",
+    icon: BookOpen,
+  },
+  {
     title: "Implementation Guides",
     description: "Step-by-step setup guides for channels, routing, and widgets.",
     href: "/resources/guides",
+    icon: BookOpen,
+  },
+  {
+    title: "Communication Glossary",
+    description: "Definitions for CPaaS, MTProto, Bot API, and inbox workflows.",
+    href: "/resources/glossary",
     icon: BookOpen,
   },
   {

@@ -134,6 +134,34 @@ export function SolutionDetailClient({ spec }: { spec: SolutionPageSpec }) {
               </Link>
             ))}
           </div>
+
+          {spec.faqs && spec.faqs.length > 0 && (
+            <div className="pt-8 border-t border-[#E2E8F0] dark:border-slate-800 space-y-5">
+              <div className="space-y-1">
+                <div className="text-xs font-semibold uppercase tracking-wider text-[#0D9488]">
+                  Frequently Asked Questions
+                </div>
+                <h2 className="text-xl font-bold text-[#111827] dark:text-white">
+                  {spec.segment} Communication FAQs
+                </h2>
+              </div>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                {spec.faqs.map((faq) => (
+                  <div
+                    key={faq.question}
+                    className="rounded-xl border border-[#E2E8F0] dark:border-slate-800 bg-[#F8FAFC] dark:bg-slate-950 p-5 space-y-2"
+                  >
+                    <h3 className="text-sm font-bold text-[#111827] dark:text-white">
+                      {faq.question}
+                    </h3>
+                    <p className="text-xs text-[#64748B] dark:text-slate-400 leading-relaxed">
+                      {faq.answer}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
         </div>
       </section>
     </SiteLayout>

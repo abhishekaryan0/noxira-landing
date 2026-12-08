@@ -8,11 +8,14 @@ export interface ProductPageSpec {
   description: string;
   seoTitle: string;
   seoDescription: string;
+  keywords: string[];
   demoTab: ExplorerTabId;
   demoCaption: string;
   highlights: Array<{ title: string; detail: string }>;
   workflow: Array<{ step: string; title: string; detail: string }>;
   controls: string[];
+  faqs: Array<{ question: string; answer: string }>;
+  relatedLinks: Array<{ label: string; href: string }>;
 }
 
 export const PRODUCT_PAGES: Record<string, ProductPageSpec> = {
@@ -23,9 +26,15 @@ export const PRODUCT_PAGES: Record<string, ProductPageSpec> = {
     headline: "Every Conversation, Finally in Sync.",
     description:
       "Bring WhatsApp, Instagram Direct, Facebook Messenger, Telegram (Bot and Personal Account), and Website Live Chat into one structured team queue.",
-    seoTitle: "Unified Inbox — Omnichannel Customer Conversations | Noxira",
+    seoTitle: "Omnichannel Inbox Software — Unified Customer Conversations",
     seoDescription:
-      "Manage WhatsApp, Instagram, Facebook Messenger, Telegram, and Website Live Chat conversations in one shared workspace with assignments, notes, and saved replies.",
+      "Manage WhatsApp, Instagram, Facebook Messenger, Telegram, and Website Live Chat conversations in one omnichannel inbox software with assignments, internal notes, and saved replies.",
+    keywords: [
+      "omnichannel inbox software",
+      "unified inbox software",
+      "shared team inbox",
+      "omnichannel customer conversations",
+    ],
     demoTab: "inbox",
     demoCaption: "Interactive Unified Inbox preview using isolated sample conversations.",
     highlights: [
@@ -68,6 +77,24 @@ export const PRODUCT_PAGES: Record<string, ProductPageSpec> = {
       "PostgreSQL-backed message persistence with status tracking and retry support",
       "Team-scoped visibility ensures agents only access authorized channels",
     ],
+    faqs: [
+      {
+        question: "Which channels appear inside Noxira's Unified Inbox?",
+        answer:
+          "WhatsApp Business, Instagram Direct, Facebook Messenger, Telegram (both Personal MTProto accounts and Bot API bots), and Website Live Chat all flow into the same 3-panel Unified Inbox.",
+      },
+      {
+        question: "Can agents collaborate without sending notes to customers?",
+        answer:
+          "Yes. Agents can switch between Reply and Internal Note in the composer to leave private context for teammates inside any conversation thread.",
+      },
+    ],
+    relatedLinks: [
+      { label: "Omnichannel Communication", href: "/omnichannel-communication" },
+      { label: "Team Management", href: "/product/team-management" },
+      { label: "WhatsApp Business", href: "/channels/whatsapp" },
+      { label: "Telegram Integration", href: "/channels/telegram" },
+    ],
   },
   "social-messaging": {
     slug: "social-messaging",
@@ -76,9 +103,15 @@ export const PRODUCT_PAGES: Record<string, ProductPageSpec> = {
     headline: "Connect Multiple Accounts Across Every Platform.",
     description:
       "Manage multiple WhatsApp Business numbers, Facebook Pages, Instagram accounts, Telegram Bots, and personal Telegram accounts from one control plane.",
-    seoTitle: "Social Messaging — Multi-Account Channel Management | Noxira",
+    seoTitle: "Social Messaging Management Platform — Multi-Account Channels",
     seoDescription:
-      "Connect and manage multiple WhatsApp, Facebook Messenger, Instagram Direct, and Telegram accounts with per-account team permissions.",
+      "Connect and manage multiple WhatsApp, Facebook Messenger, Instagram Direct, and Telegram accounts in one social messaging management platform with team permissions.",
+    keywords: [
+      "social messaging management platform",
+      "multi-account social inbox",
+      "WhatsApp and Instagram management",
+      "Telegram multi-bot management",
+    ],
     demoTab: "channels",
     demoCaption: "Illustrative multi-account channel configuration preview.",
     highlights: [
@@ -121,6 +154,24 @@ export const PRODUCT_PAGES: Record<string, ProductPageSpec> = {
       "Plan-based channel limits enforced cleanly on the backend",
       "Independent webhook secrets and per-connection identifiers for Telegram Bots",
     ],
+    faqs: [
+      {
+        question: "Can we connect multiple accounts on the same social platform?",
+        answer:
+          "Yes. Subject to your plan's channel limits, you can connect multiple WhatsApp numbers, Facebook Pages, Instagram Business accounts, and Telegram Bots in one workspace.",
+      },
+      {
+        question: "Are channel credentials shared with support agents?",
+        answer:
+          "No. Channel tokens and sessions stay encrypted on the backend while agents work inside the Unified Inbox via role-based permissions.",
+      },
+    ],
+    relatedLinks: [
+      { label: "WhatsApp Business", href: "/channels/whatsapp" },
+      { label: "Instagram Direct", href: "/channels/instagram" },
+      { label: "Facebook Messenger", href: "/channels/facebook-messenger" },
+      { label: "Telegram", href: "/channels/telegram" },
+    ],
   },
   "team-management": {
     slug: "team-management",
@@ -129,9 +180,15 @@ export const PRODUCT_PAGES: Record<string, ProductPageSpec> = {
     headline: "Your Team. One Connected Conversation.",
     description:
       "Organize agents and managers into teams with role-based permissions, invitation workflows, and granular channel access controls.",
-    seoTitle: "Team Management & Role-Based Permissions | Noxira",
+    seoTitle: "Team Inbox Management Software & Role-Based Permissions",
     seoDescription:
-      "Manage workspace teams, agents, managers, invitations, and per-channel access permissions in Noxira.",
+      "Organize workspace teams, agents, managers, invitations, and per-channel access permissions in Noxira's team inbox management software.",
+    keywords: [
+      "team inbox management software",
+      "omnichannel team inbox",
+      "multi-agent messaging platform",
+      "team communication management",
+    ],
     demoTab: "team",
     demoCaption: "Interactive Team Management & channel access preview (sample data).",
     highlights: [
@@ -174,6 +231,23 @@ export const PRODUCT_PAGES: Record<string, ProductPageSpec> = {
       "Removing team access preserves historical conversations cleanly",
       "Workspace isolation enforced across every API endpoint",
     ],
+    faqs: [
+      {
+        question: "What workspace roles are available in Noxira?",
+        answer:
+          "Noxira supports Client Owner, Manager, and Agent roles, allowing Owners to control billing and channels, Managers to oversee queues and analytics, and Agents to focus on assigned team threads.",
+      },
+      {
+        question: "What happens to chat history if a team's channel access changes?",
+        answer:
+          "Removing or updating team channel access restricts future visibility cleanly without deleting historical conversation records.",
+      },
+    ],
+    relatedLinks: [
+      { label: "Unified Inbox", href: "/product/unified-inbox" },
+      { label: "Automation", href: "/product/automation" },
+      { label: "Customer Support Solutions", href: "/solutions/customer-support" },
+    ],
   },
   contacts: {
     slug: "contacts",
@@ -182,9 +256,15 @@ export const PRODUCT_PAGES: Record<string, ProductPageSpec> = {
     headline: "Know the Customer Behind Every Conversation.",
     description:
       "Maintain a centralized directory of customer profiles, contact groups, tags, opt-in preferences, and linked conversation context.",
-    seoTitle: "Contacts & CRM — Customer Profiles & Segmentation | Noxira",
+    seoTitle: "Customer Contact Management — Profiles, Tags & Segmentation",
     seoDescription:
-      "Organize customer contacts, groups, tags, and opt-in preferences across your omnichannel workspace.",
+      "Organize customer contacts, groups, tags, and opt-in preferences across your omnichannel workspace with Noxira customer contact management.",
+    keywords: [
+      "customer contact management",
+      "omnichannel contact profiles",
+      "customer segmentation software",
+      "WhatsApp contact groups",
+    ],
     demoTab: "contacts",
     demoCaption: "Interactive Contacts & CRM directory preview (sample data).",
     highlights: [
@@ -227,6 +307,23 @@ export const PRODUCT_PAGES: Record<string, ProductPageSpec> = {
       "DND and channel consent flags respected during campaign preparation",
       "Searchable across Inbox and Contact Directory",
     ],
+    faqs: [
+      {
+        question: "How does Noxira link contacts across conversations?",
+        answer:
+          "Customer profiles store phone numbers, social channel identifiers, tags, group memberships, and full conversation history so agents always have context in the Unified Inbox.",
+      },
+      {
+        question: "Can contacts be grouped for targeted broadcasts?",
+        answer:
+          "Yes. You can organize contacts into segmented groups while tracking channel consent and DND preferences.",
+      },
+    ],
+    relatedLinks: [
+      { label: "Broadcasts & Campaigns", href: "/product/broadcasts" },
+      { label: "Unified Inbox", href: "/product/unified-inbox" },
+      { label: "Marketing Teams", href: "/solutions/marketing-teams" },
+    ],
   },
   broadcasts: {
     slug: "broadcasts",
@@ -235,9 +332,15 @@ export const PRODUCT_PAGES: Record<string, ProductPageSpec> = {
     headline: "Reach More Customers. Without Losing the Personal Touch.",
     description:
       "Create, schedule, and monitor outbound messaging campaigns to segmented contact groups with clear status tracking.",
-    seoTitle: "Broadcasts & Campaigns — Segmented Outbound Messaging | Noxira",
+    seoTitle: "Business Broadcast Platform — Segmented Campaigns & Messaging",
     seoDescription:
-      "Build and schedule targeted messaging campaigns to contact groups with live status tracking and reporting.",
+      "Build and schedule targeted WhatsApp and messaging campaigns to opted-in contact groups with live status tracking in Noxira's business broadcast platform.",
+    keywords: [
+      "business broadcast platform",
+      "WhatsApp broadcast platform",
+      "messaging campaign management",
+      "WhatsApp campaign management",
+    ],
     demoTab: "broadcast",
     demoCaption: "Interactive Broadcast & Campaign builder preview (sample data).",
     highlights: [
@@ -280,6 +383,23 @@ export const PRODUCT_PAGES: Record<string, ProductPageSpec> = {
       "Wallet and usage metering clearly separated for metered channels",
       "Permission-gated campaign creation for authorized workspace roles",
     ],
+    faqs: [
+      {
+        question: "How are WhatsApp broadcast usage charges handled?",
+        answer:
+          "Your Noxira subscription covers workspace features, seats, and channels, while metered WhatsApp Business and SMS provider charges are tracked separately via your prepaid Communication Wallet.",
+      },
+      {
+        question: "Does Noxira enforce consent and template rules for broadcasts?",
+        answer:
+          "Yes. Broadcasts target segmented contact groups with consent/DND awareness and follow applicable channel provider policies and template requirements.",
+      },
+    ],
+    relatedLinks: [
+      { label: "Contacts & CRM", href: "/product/contacts" },
+      { label: "WhatsApp Business", href: "/channels/whatsapp" },
+      { label: "Pricing & Wallet", href: "/pricing" },
+    ],
   },
   automation: {
     slug: "automation",
@@ -288,9 +408,15 @@ export const PRODUCT_PAGES: Record<string, ProductPageSpec> = {
     headline: "Automate the Work Behind Every Conversation.",
     description:
       "Streamline queue distribution and first-response workflows with configurable channel routing strategies, saved replies, and widget greetings.",
-    seoTitle: "Automation — Routing Rules & Response Workflows | Noxira",
+    seoTitle: "Customer Communication Automation — Routing & Response Workflows",
     seoDescription:
-      "Automate conversation assignment with Manual, Round Robin, and Balanced Workload routing alongside saved replies and widget greetings.",
+      "Automate conversation assignment with Manual, Round Robin, and Balanced Workload routing alongside saved replies and chat widget greetings.",
+    keywords: [
+      "customer communication automation",
+      "messaging automation platform",
+      "conversation workflow automation",
+      "conversation assignment software",
+    ],
     demoTab: "automation",
     demoCaption: "Interactive Automation workflow preview (sample data).",
     highlights: [
@@ -333,6 +459,23 @@ export const PRODUCT_PAGES: Record<string, ProductPageSpec> = {
       "Team leads can override or reassign conversations at any time",
       "Deterministic routing rules without opaque black-box behavior",
     ],
+    faqs: [
+      {
+        question: "What automation capabilities are built into Noxira?",
+        answer:
+          "Noxira provides deterministic channel-to-team routing (Manual, Round Robin, Balanced Workload), reusable Saved Replies inside the Unified Inbox, and automated welcome/offline messages for Website Live Chat widgets.",
+      },
+      {
+        question: "Can managers override automated conversation assignments?",
+        answer:
+          "Yes. Team leads and managers can reassign any conversation thread manually at any time inside the Unified Inbox.",
+      },
+    ],
+    relatedLinks: [
+      { label: "Team Management", href: "/product/team-management" },
+      { label: "Unified Inbox", href: "/product/unified-inbox" },
+      { label: "Website Live Chat", href: "/product/live-chat" },
+    ],
   },
   "live-chat": {
     slug: "live-chat",
@@ -341,9 +484,15 @@ export const PRODUCT_PAGES: Record<string, ProductPageSpec> = {
     headline: "Turn Website Visitors Into Conversations.",
     description:
       "Deploy a customizable website chat widget with your brand colors, pre-chat visitor fields, and direct Unified Inbox routing.",
-    seoTitle: "Website Live Chat Widget | Noxira",
+    seoTitle: "Website Live Chat Software — Branded Embeddable Chat Widget",
     seoDescription:
-      "Embed a branded live chat widget on your website and handle visitor conversations inside Noxira's Unified Inbox.",
+      "Embed a branded website live chat software widget with pre-chat fields and handle visitor conversations inside Noxira's Unified Inbox.",
+    keywords: [
+      "website live chat software",
+      "website live chat widget",
+      "embeddable business chat widget",
+      "omnichannel live chat",
+    ],
     demoTab: "website-chat",
     demoCaption: "Interactive Website Live Chat widget preview (sample data).",
     highlights: [
@@ -386,6 +535,23 @@ export const PRODUCT_PAGES: Record<string, ProductPageSpec> = {
       "Domain configuration and team routing per widget",
       "Conversations preserved alongside social messaging history",
     ],
+    faqs: [
+      {
+        question: "Can we customize the appearance and pre-chat fields of the live chat widget?",
+        answer:
+          "Yes. You can configure widget colors, title, welcome and offline greetings, allowed domains, and pre-chat visitor fields per widget.",
+      },
+      {
+        question: "Where do website visitors' messages get answered?",
+        answer:
+          "Every widget message enters your Unified Inbox alongside WhatsApp, Instagram, Messenger, and Telegram threads.",
+      },
+    ],
+    relatedLinks: [
+      { label: "Website Chat Channel", href: "/channels/website-chat" },
+      { label: "Unified Inbox", href: "/product/unified-inbox" },
+      { label: "Solutions for Ecommerce", href: "/solutions/ecommerce" },
+    ],
   },
   analytics: {
     slug: "analytics",
@@ -394,9 +560,15 @@ export const PRODUCT_PAGES: Record<string, ProductPageSpec> = {
     headline: "Understand Every Conversation. Improve Every Interaction.",
     description:
       "Monitor conversation volume, channel distribution, campaign activity, and team workload using real workspace database aggregations.",
-    seoTitle: "Analytics & Reports — Messaging & Team Insights | Noxira",
+    seoTitle: "Messaging Analytics Software — Conversation & Team Reports",
     seoDescription:
-      "Track conversation volume, channel activity, campaign metrics, and team workload in Noxira.",
+      "Track conversation volume, channel activity, campaign metrics, and team workload in Noxira's messaging analytics software.",
+    keywords: [
+      "messaging analytics software",
+      "customer communication analytics",
+      "team inbox reporting",
+      "campaign delivery reports",
+    ],
     demoTab: "analytics",
     demoCaption: "Illustrative Analytics dashboard preview using sample data.",
     highlights: [
@@ -438,6 +610,23 @@ export const PRODUCT_PAGES: Record<string, ProductPageSpec> = {
       "Strict tenant isolation ensures reporting only reflects your workspace",
       "Superadmin platform metrics kept completely separate from client views",
       "No synthetic or fabricated metrics in production reports",
+    ],
+    faqs: [
+      {
+        question: "What metrics can managers inspect in Analytics & Reports?",
+        answer:
+          "Managers and Owners can review conversation volume across channels, open versus resolved threads, team workload distribution, and broadcast campaign execution metrics.",
+      },
+      {
+        question: "Are analytics isolated per workspace?",
+        answer:
+          "Yes. All reporting is strictly scoped to your tenant workspace.",
+      },
+    ],
+    relatedLinks: [
+      { label: "Unified Inbox", href: "/product/unified-inbox" },
+      { label: "Broadcasts & Campaigns", href: "/product/broadcasts" },
+      { label: "Team Management", href: "/product/team-management" },
     ],
   },
 };

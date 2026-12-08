@@ -1,4 +1,5 @@
 import React from "react";
+import Link from "next/link";
 import { Inbox, Radio, Users, ShieldCheck, Send, Wallet } from "lucide-react";
 
 const PLATFORM_PILLARS = [
@@ -56,7 +57,19 @@ export function PlatformArchitectureSection() {
           </h2>
           <p className="text-sm text-[#64748B] dark:text-slate-400">
             Every module inside Noxira is designed around multi-channel clarity, strict team access
-            control, and measurable operational visibility.
+            control, and measurable operational visibility across{" "}
+            <Link href="/cpaas-platform" className="text-[#2563EB] hover:underline font-medium">
+              CPaaS
+            </Link>
+            ,{" "}
+            <Link href="/omnichannel-communication" className="text-[#2563EB] hover:underline font-medium">
+              omnichannel communication
+            </Link>
+            , and{" "}
+            <Link href="/business-messaging" className="text-[#2563EB] hover:underline font-medium">
+              business messaging
+            </Link>
+            .
           </p>
         </div>
 

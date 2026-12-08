@@ -23,13 +23,14 @@ export function HeroSection() {
           </div>
 
           <h1 className="text-3xl sm:text-4xl lg:text-[44px] font-bold tracking-tight leading-[1.13] text-white">
-            Every Customer Conversation.{" "}
-            <span className="text-blue-400">One Connected Workspace.</span>
+            CPaaS Platform for{" "}
+            <span className="text-blue-400">Omnichannel Business Communication</span>
           </h1>
 
           <p className="text-base text-slate-300 leading-relaxed">
-            Connect your business messaging channels, manage customer conversations, run
-            broadcasts, and bring your teams together through one connected communication platform.
+            Connect WhatsApp Business, Instagram Direct, Facebook Messenger, Telegram, and Website
+            Live Chat in one connected workspace — with a shared Unified Inbox, segmented
+            broadcasts, team routing, and customer engagement analytics.
           </p>
 
           <div className="flex flex-wrap items-center gap-4 pt-1">

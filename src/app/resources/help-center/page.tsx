@@ -3,17 +3,35 @@ import Link from "next/link";
 import { HelpCircle, ArrowRight } from "lucide-react";
 import { SiteLayout } from "@/components/SiteLayout";
 import { FAQS } from "@/data/faq";
+import { JsonLd } from "@/components/JsonLd";
+import { buildBreadcrumbSchema, buildFaqSchema, buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Help Center & Frequently Asked Questions | Noxira",
+export const metadata: Metadata = buildPageMetadata({
+  title: "Help Center & Frequently Asked Questions",
   description:
     "Find answers about Noxira workspaces, supported channels (WhatsApp, Instagram, Messenger, Telegram), team access, and subscription billing.",
-  alternates: { canonical: "/resources/help-center" },
-};
+  path: "/resources/help-center",
+  keywords: [
+    "Noxira help center",
+    "Noxira support",
+    "omnichannel inbox help",
+    "Communication Wallet billing",
+  ],
+});
 
 export default function HelpCenterPage() {
   return (
     <SiteLayout>
+      <JsonLd
+        data={[
+          buildBreadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Resources", path: "/resources" },
+            { name: "Help Center", path: "/resources/help-center" },
+          ]),
+          buildFaqSchema(FAQS.map((f) => ({ question: f.q, answer: f.a }))),
+        ]}
+      />
       <section className="bg-white dark:bg-slate-900 pt-14 pb-12 border-b border-[#E2E8F0] dark:border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 max-w-3xl space-y-4">
           <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#2563EB]">

@@ -2,11 +2,13 @@ import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Privacy Policy",
-  description: "Privacy Policy for Noxira – Powering Business Communication.",
-};
+  description: "Privacy Policy for Noxira — omnichannel business communication platform.",
+  path: "/privacy",
+});
 
 export default function PrivacyPage() {
   return (

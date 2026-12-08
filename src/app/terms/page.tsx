@@ -2,11 +2,13 @@ import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Terms of Service",
-  description: "Terms of Service for Noxira – Powering Business Communication.",
-};
+  description: "Terms of Service for Noxira — omnichannel business communication platform.",
+  path: "/terms",
+});
 
 export default function TermsPage() {
   return (

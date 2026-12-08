@@ -3,17 +3,31 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { SiteLayout } from "@/components/SiteLayout";
 import { SOLUTIONS_MENU_ITEMS } from "@/lib/navigation";
+import { JsonLd } from "@/components/JsonLd";
+import { buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Solutions by Team & Business Type | Noxira",
+export const metadata: Metadata = buildPageMetadata({
+  title: "Solutions by Team & Business Type — SMBs, Agencies, Ecommerce & Support",
   description:
-    "See how small businesses, agencies, ecommerce brands, customer support, and marketing teams use Noxira to organize customer communication.",
-  alternates: { canonical: "/solutions" },
-};
+    "See how small businesses, marketing agencies, ecommerce brands, customer support, sales, and marketing teams use Noxira to organize customer communication.",
+  path: "/solutions",
+  keywords: [
+    "business messaging solutions",
+    "CPaaS for small businesses",
+    "omnichannel platform for ecommerce",
+    "messaging platform for agencies",
+  ],
+});
 
 export default function SolutionsOverviewPage() {
   return (
     <SiteLayout>
+      <JsonLd
+        data={buildBreadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Solutions", path: "/solutions" },
+        ])}
+      />
       <section className="bg-white dark:bg-slate-900 pt-14 pb-12 border-b border-[#E2E8F0] dark:border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 max-w-3xl space-y-4">
           <div className="text-xs font-semibold uppercase tracking-wider text-[#0D9488]">

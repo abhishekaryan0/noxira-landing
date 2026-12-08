@@ -65,6 +65,9 @@ export function FinalCtaAndFooter({ onOpenContact }: { onOpenContact: () => void
             <div className="lg:col-span-2 space-y-3">
               <div className="text-xs font-semibold uppercase tracking-wider text-white">Product</div>
               <ul className="space-y-2 text-sm">
+                <li><Link href="/cpaas-platform" className="hover:text-white">CPaaS Platform</Link></li>
+                <li><Link href="/omnichannel-communication" className="hover:text-white">Omnichannel</Link></li>
+                <li><Link href="/business-messaging" className="hover:text-white">Business Messaging</Link></li>
                 <li><Link href="/product/unified-inbox" className="hover:text-white">Unified Inbox</Link></li>
                 <li><Link href="/product/social-messaging" className="hover:text-white">Social Messaging</Link></li>
                 <li><Link href="/product/team-management" className="hover:text-white">Team Management</Link></li>
@@ -95,6 +98,7 @@ export function FinalCtaAndFooter({ onOpenContact }: { onOpenContact: () => void
                 <li><Link href="/solutions/ecommerce" className="hover:text-white">Ecommerce</Link></li>
                 <li><Link href="/solutions/customer-support" className="hover:text-white">Customer Support</Link></li>
                 <li><Link href="/solutions/marketing-teams" className="hover:text-white">Marketing Teams</Link></li>
+                <li><Link href="/solutions/sales-teams" className="hover:text-white">Sales Teams</Link></li>
               </ul>
             </div>
 
@@ -104,7 +108,10 @@ export function FinalCtaAndFooter({ onOpenContact }: { onOpenContact: () => void
                 <li><Link href="/about" className="hover:text-white">About</Link></li>
                 <li><Link href="/pricing" className="hover:text-white">Pricing</Link></li>
                 <li><Link href="/contact" className="hover:text-white">Contact</Link></li>
+                <li><Link href="/resources" className="hover:text-white">Resources</Link></li>
+                <li><Link href="/resources/blog" className="hover:text-white">Blog</Link></li>
                 <li><Link href="/resources/guides" className="hover:text-white">Guides</Link></li>
+                <li><Link href="/resources/glossary" className="hover:text-white">Glossary</Link></li>
                 <li><Link href="/resources/help-center" className="hover:text-white">Help Center</Link></li>
                 <li><Link href="/privacy" className="hover:text-white">Privacy Policy</Link></li>
                 <li><Link href="/terms" className="hover:text-white">Terms of Service</Link></li>

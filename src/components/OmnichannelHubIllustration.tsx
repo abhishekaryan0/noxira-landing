@@ -126,13 +126,13 @@ export function OmnichannelHubIllustration() {
 
   return (
     <div
-      className="relative w-full max-w-[600px] mx-auto select-none"
+      className="relative w-full max-w-[660px] mx-auto select-none"
       aria-label="Noxira Communication Hub connecting WhatsApp, Instagram, Facebook Messenger, Telegram, and Website Live Chat"
     >
       {/* Subtle Blue / Teal Radial Glow */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-4 rounded-full bg-[radial-gradient(circle_at_50%_50%,rgba(37,99,235,0.26),rgba(13,148,136,0.12)_50%,transparent_74%)] blur-xl"
+        className="pointer-events-none absolute inset-4 rounded-full bg-[radial-gradient(circle_at_50%_50%,rgba(37,99,235,0.28),rgba(13,148,136,0.14)_50%,transparent_74%)] blur-xl"
       />
 
       {/* In-flow SVG sets intrinsic 600x520 aspect dimensions so container never collapses */}
@@ -207,15 +207,15 @@ export function OmnichannelHubIllustration() {
                   id={`hub-path-${ch.key}`}
                   d={pathD}
                   fill="none"
-                  stroke={isHighlighted ? ch.stroke : "rgba(148, 163, 184, 0.36)"}
-                  strokeWidth={isHighlighted ? 2.6 : 1.5}
-                  strokeOpacity={isDimmed ? 0.25 : isHighlighted ? 1 : 0.85}
+                  stroke={isHighlighted ? ch.stroke : "rgba(148, 163, 184, 0.44)"}
+                  strokeWidth={isHighlighted ? 2.8 : 1.65}
+                  strokeOpacity={isDimmed ? 0.25 : isHighlighted ? 1 : 0.9}
                   className="transition-all duration-300"
                 />
                 <circle
                   cx={ch.x}
                   cy={ch.y}
-                  r={isHighlighted ? 4.2 : 3.2}
+                  r={isHighlighted ? 4.4 : 3.4}
                   fill={ch.stroke}
                   fillOpacity={isDimmed ? 0.2 : 0.95}
                   filter="url(#hub-particle-glow)"
@@ -229,16 +229,16 @@ export function OmnichannelHubIllustration() {
 
         {/* Central Noxira Communication Hub */}
         <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-20 flex flex-col items-center justify-center">
-          <div className="hub-pulse-ring absolute -inset-3 rounded-3xl border border-[#2563EB]/45 bg-[#2563EB]/15" />
-          <div className="relative w-28 h-28 sm:w-32 sm:h-32 rounded-2xl bg-[#0D182E]/95 border border-blue-400/30 shadow-2xl backdrop-blur-md flex flex-col items-center justify-center p-3 text-center">
+          <div className="hub-pulse-ring absolute -inset-3.5 rounded-3xl border border-[#2563EB]/50 bg-[#2563EB]/15" />
+          <div className="relative w-32 h-32 sm:w-36 sm:h-36 rounded-2xl bg-[#0B162C]/95 border border-blue-400/45 shadow-2xl backdrop-blur-md flex flex-col items-center justify-center p-3.5 text-center">
             <Image
               src="/brand/noxira-logo-dark.png"
               alt="Noxira"
-              width={98}
-              height={24}
-              className="h-5 sm:h-6 w-auto object-contain"
+              width={108}
+              height={26}
+              className="h-6 sm:h-7 w-auto object-contain"
             />
-            <span className="mt-2 text-[9px] sm:text-[10px] font-semibold tracking-wide uppercase text-teal-300 leading-tight">
+            <span className="mt-2.5 text-[10px] sm:text-[11px] font-bold tracking-wider uppercase text-teal-300 leading-tight">
               Noxira Communication Hub
             </span>
           </div>
@@ -281,7 +281,7 @@ export function OmnichannelHubIllustration() {
             >
               <div className="flex flex-col items-center gap-1.5 cursor-default">
                 <div
-                  className={`w-11 h-11 sm:w-14 sm:h-14 rounded-2xl border backdrop-blur-md flex items-center justify-center shadow-lg transition-transform duration-200 ${
+                  className={`w-12 h-12 sm:w-14 sm:h-14 rounded-2xl border backdrop-blur-md flex items-center justify-center shadow-lg transition-transform duration-200 ${
                     ch.iconBg
                   } ${isHighlighted ? "scale-110 ring-2 ring-white/35" : ""}`}
                 >
@@ -289,10 +289,10 @@ export function OmnichannelHubIllustration() {
                 </div>
 
                 <span
-                  className={`px-2 py-0.5 rounded-full text-[10px] font-semibold whitespace-nowrap border transition-all duration-200 ${
+                  className={`px-2.5 py-0.5 rounded-full text-[10px] sm:text-[11px] font-semibold whitespace-nowrap border transition-all duration-200 ${
                     isHighlighted
                       ? "bg-white text-[#101D35] border-white shadow-md"
-                      : "bg-[#0D182E]/95 text-slate-100 border-white/15"
+                      : "bg-[#0B162C]/95 text-slate-100 border-white/20"
                   }`}
                 >
                   {isHighlighted ? ch.label : ch.shortLabel}

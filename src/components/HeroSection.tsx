@@ -19,7 +19,7 @@ export function HeroSection() {
         <div className="lg:col-span-5 space-y-6">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-[11px] font-semibold tracking-wider uppercase text-slate-200">
             <span className="w-1.5 h-1.5 rounded-full bg-[#0D9488]" />
-            Omnichannel Customer Communication
+            CPaaS &amp; Omnichannel Business Communication
           </div>
 
           <h1 className="text-3xl sm:text-4xl lg:text-[44px] font-bold tracking-tight leading-[1.13] text-white">
@@ -28,8 +28,8 @@ export function HeroSection() {
           </h1>
 
           <p className="text-base text-slate-300 leading-relaxed">
-            Connect your messaging channels, bring every conversation together, and empower your
-            team to engage customers from one intelligent workspace.
+            Connect your business messaging channels, manage customer conversations, run
+            broadcasts, and bring your teams together through one connected communication platform.
           </p>
 
           <div className="flex flex-wrap items-center gap-4 pt-1">
@@ -50,9 +50,9 @@ export function HeroSection() {
 
           <div className="flex flex-wrap items-center gap-4 pt-2 text-xs text-slate-300">
             {[
-              "WhatsApp & Social Channels",
+              "Omnichannel Messaging",
               "Website Live Chat",
-              "Team Routing & Campaigns",
+              "Broadcasts & Team Collaboration",
             ].map((label) => (
               <span key={label} className="inline-flex items-center gap-1.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-[#0D9488]" />

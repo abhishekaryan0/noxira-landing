@@ -10,27 +10,22 @@ export function HeroSection() {
   return (
     <section
       id="top"
-      className="relative bg-[#101D35] text-white pt-24 pb-12 lg:pt-28 lg:pb-16 overflow-hidden"
+      className="relative bg-[#101D35] text-white pt-24 pb-12 lg:pt-24 lg:pb-14 overflow-hidden"
     >
       <SectionBackdrop variant="navy" />
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
         {/* Left: Preserved Hero Copy */}
         <div className="lg:col-span-5 space-y-6">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-[11px] font-semibold tracking-wider uppercase text-slate-200">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#0D9488]" />
-            CPaaS &amp; Omnichannel Business Communication
-          </div>
-
           <h1 className="text-3xl sm:text-4xl lg:text-[44px] font-bold tracking-tight leading-[1.13] text-white">
-            CPaaS Platform for{" "}
-            <span className="text-blue-400">Omnichannel Business Communication</span>
+            Every Customer Conversation.{" "}
+            <span className="text-blue-400">One Connected Workspace.</span>
           </h1>
 
           <p className="text-base text-slate-300 leading-relaxed">
             Connect WhatsApp Business, Instagram Direct, Facebook Messenger, Telegram, and Website
-            Live Chat in one connected workspace — with a shared Unified Inbox, segmented
-            broadcasts, team routing, and customer engagement analytics.
+            Live Chat in one CPaaS and omnichannel communication workspace — with a shared Unified
+            Inbox, segmented broadcasts, team routing, and analytics.
           </p>
 
           <div className="flex flex-wrap items-center gap-4 pt-1">

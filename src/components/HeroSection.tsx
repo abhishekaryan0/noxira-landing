@@ -5,7 +5,6 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { SectionBackdrop } from "./SectionBackdrop";
 import { OmnichannelHubIllustration } from "./OmnichannelHubIllustration";
-import { SITE_CONFIG } from "@/lib/constants";
 
 export function HeroSection() {
   return (
@@ -33,7 +32,7 @@ export function HeroSection() {
             team to engage customers from one intelligent workspace.
           </p>
 
-          <div className="flex flex-wrap items-center gap-3.5 pt-1">
+          <div className="flex flex-wrap items-center gap-4 pt-1">
             <Link
               href="/product"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-[#2563EB] hover:bg-blue-700 text-white text-sm font-semibold transition-colors"
@@ -46,12 +45,6 @@ export function HeroSection() {
               className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-white/10 hover:bg-white/15 border border-white/20 text-white text-sm font-semibold transition-colors"
             >
               <span>View Features</span>
-            </a>
-            <a
-              href={SITE_CONFIG.loginUrl}
-              className="inline-flex items-center gap-2 px-5 py-3 rounded-lg text-slate-200 hover:text-white text-sm font-medium transition-colors"
-            >
-              <span>Login</span>
             </a>
           </div>
 

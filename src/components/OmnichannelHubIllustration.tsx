@@ -40,12 +40,12 @@ const CHANNEL_NODES: ChannelNode[] = [
     key: "whatsapp",
     label: "WhatsApp Business",
     shortLabel: "WhatsApp",
-    x: 108,
+    x: 112,
     y: 112,
-    cx: 195,
-    cy: 150,
+    cx: 196,
+    cy: 152,
     stroke: "#25D366",
-    iconBg: "bg-[#25D366]/15 text-[#25D366] border-[#25D366]/35",
+    iconBg: "bg-[#25D366]/20 text-[#25D366] border-[#25D366]/45",
     floatClass: "hub-float-a",
     dur: "3.8s",
     begin: "0s",
@@ -55,12 +55,12 @@ const CHANNEL_NODES: ChannelNode[] = [
     key: "instagram",
     label: "Instagram Direct",
     shortLabel: "Instagram",
-    x: 492,
+    x: 488,
     y: 112,
-    cx: 405,
-    cy: 150,
+    cx: 404,
+    cy: 152,
     stroke: "#EC4899",
-    iconBg: "bg-pink-500/15 text-pink-400 border-pink-400/35",
+    iconBg: "bg-pink-500/20 text-pink-400 border-pink-400/45",
     floatClass: "hub-float-b",
     dur: "4.1s",
     begin: "0.7s",
@@ -70,12 +70,12 @@ const CHANNEL_NODES: ChannelNode[] = [
     key: "messenger",
     label: "Facebook Messenger",
     shortLabel: "Messenger",
-    x: 530,
-    y: 266,
-    cx: 430,
+    x: 524,
+    y: 264,
+    cx: 428,
     cy: 256,
     stroke: "#0084FF",
-    iconBg: "bg-[#0084FF]/15 text-[#38BDF8] border-[#0084FF]/35",
+    iconBg: "bg-[#0084FF]/20 text-[#38BDF8] border-[#0084FF]/45",
     floatClass: "hub-float-c",
     dur: "3.9s",
     begin: "1.3s",
@@ -85,12 +85,12 @@ const CHANNEL_NODES: ChannelNode[] = [
     key: "telegram",
     label: "Telegram (Bot & Personal)",
     shortLabel: "Telegram",
-    x: 468,
-    y: 414,
-    cx: 390,
-    cy: 365,
+    x: 466,
+    y: 412,
+    cx: 392,
+    cy: 364,
     stroke: "#2AABEE",
-    iconBg: "bg-[#2AABEE]/15 text-[#38BDF8] border-[#2AABEE]/35",
+    iconBg: "bg-[#2AABEE]/20 text-[#38BDF8] border-[#2AABEE]/45",
     floatClass: "hub-float-a",
     dur: "4.2s",
     begin: "1.9s",
@@ -100,12 +100,12 @@ const CHANNEL_NODES: ChannelNode[] = [
     key: "website",
     label: "Website Live Chat",
     shortLabel: "Live Chat",
-    x: 124,
-    y: 410,
-    cx: 205,
-    cy: 365,
+    x: 126,
+    y: 408,
+    cx: 204,
+    cy: 364,
     stroke: "#6366F1",
-    iconBg: "bg-indigo-500/15 text-indigo-300 border-indigo-400/35",
+    iconBg: "bg-indigo-500/20 text-indigo-300 border-indigo-400/45",
     floatClass: "hub-float-b",
     dur: "4.0s",
     begin: "2.4s",
@@ -114,11 +114,11 @@ const CHANNEL_NODES: ChannelNode[] = [
 ];
 
 const SUPPORTING_NODES = [
-  { label: "Broadcasts", x: 222, y: 58, icon: Radio },
-  { label: "Automation", x: 382, y: 58, icon: Zap },
-  { label: "Teams", x: 66, y: 262, icon: Users },
-  { label: "Contacts", x: 232, y: 462, icon: UserSquare2 },
-  { label: "Analytics", x: 368, y: 462, icon: BarChart2 },
+  { label: "Broadcasts", x: 222, y: 54, icon: Radio },
+  { label: "Automation", x: 382, y: 54, icon: Zap },
+  { label: "Teams", x: 74, y: 262, icon: Users },
+  { label: "Contacts", x: 230, y: 464, icon: UserSquare2 },
+  { label: "Analytics", x: 370, y: 464, icon: BarChart2 },
 ];
 
 export function OmnichannelHubIllustration() {
@@ -127,19 +127,21 @@ export function OmnichannelHubIllustration() {
   return (
     <div
       className="relative w-full max-w-[600px] mx-auto select-none"
-      aria-label="Noxira Omnichannel Communication Hub connecting WhatsApp, Instagram, Facebook Messenger, Telegram, and Website Live Chat"
+      aria-label="Noxira Communication Hub connecting WhatsApp, Instagram, Facebook Messenger, Telegram, and Website Live Chat"
     >
-      {/* Ambient Navy/Blue/Teal Backdrop Glow */}
+      {/* Subtle Blue / Teal Radial Glow */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-6 rounded-full bg-[radial-gradient(circle_at_50%_50%,rgba(37,99,235,0.22),rgba(13,148,136,0.1)_48%,transparent_72%)] blur-xl"
+        className="pointer-events-none absolute inset-4 rounded-full bg-[radial-gradient(circle_at_50%_50%,rgba(37,99,235,0.26),rgba(13,148,136,0.12)_50%,transparent_74%)] blur-xl"
       />
 
-      <div className="relative w-full aspect-[600/520] overflow-hidden">
-        {/* Vector Connection Paths & Orbital Rings */}
+      {/* In-flow SVG sets intrinsic 600x520 aspect dimensions so container never collapses */}
+      <div className="relative w-full min-h-[300px] sm:min-h-[420px]">
         <svg
           viewBox="0 0 600 520"
-          className="absolute inset-0 w-full h-full"
+          width={600}
+          height={520}
+          className="w-full h-auto block"
           aria-hidden="true"
         >
           <defs>
@@ -156,18 +158,18 @@ export function OmnichannelHubIllustration() {
           <circle
             cx="300"
             cy="260"
-            r="96"
+            r="98"
             fill="none"
-            stroke="rgba(148,163,184,0.14)"
+            stroke="rgba(148,163,184,0.2)"
             strokeWidth="1"
             strokeDasharray="4 6"
           />
           <circle
             cx="300"
             cy="260"
-            r="168"
+            r="170"
             fill="none"
-            stroke="rgba(148,163,184,0.1)"
+            stroke="rgba(148,163,184,0.14)"
             strokeWidth="1"
           />
           <circle
@@ -175,12 +177,12 @@ export function OmnichannelHubIllustration() {
             cy="260"
             r="230"
             fill="none"
-            stroke="rgba(148,163,184,0.06)"
+            stroke="rgba(148,163,184,0.08)"
             strokeWidth="1"
             strokeDasharray="2 8"
           />
 
-          {/* Subtle Connectors for Supporting Capabilities */}
+          {/* Connectors for Supporting Capabilities */}
           {SUPPORTING_NODES.map((node) => (
             <line
               key={node.label}
@@ -188,13 +190,13 @@ export function OmnichannelHubIllustration() {
               y1={node.y}
               x2="300"
               y2="260"
-              stroke="rgba(148,163,184,0.12)"
+              stroke="rgba(148,163,184,0.18)"
               strokeWidth="1"
               strokeDasharray="3 5"
             />
           ))}
 
-          {/* Primary Channel Paths + Flowing Signal Particles */}
+          {/* Primary Channel Connection Paths + Flowing Signal Particles */}
           {CHANNEL_NODES.map((ch) => {
             const pathD = `M ${ch.x} ${ch.y} Q ${ch.cx} ${ch.cy} 300 260`;
             const isHighlighted = hovered === ch.key;
@@ -205,15 +207,17 @@ export function OmnichannelHubIllustration() {
                   id={`hub-path-${ch.key}`}
                   d={pathD}
                   fill="none"
-                  stroke={isHighlighted ? ch.stroke : "rgba(148, 163, 184, 0.28)"}
-                  strokeWidth={isHighlighted ? 2.4 : 1.35}
-                  strokeOpacity={isDimmed ? 0.25 : isHighlighted ? 0.95 : 0.7}
+                  stroke={isHighlighted ? ch.stroke : "rgba(148, 163, 184, 0.36)"}
+                  strokeWidth={isHighlighted ? 2.6 : 1.5}
+                  strokeOpacity={isDimmed ? 0.25 : isHighlighted ? 1 : 0.85}
                   className="transition-all duration-300"
                 />
                 <circle
-                  r={isHighlighted ? 4 : 3}
+                  cx={ch.x}
+                  cy={ch.y}
+                  r={isHighlighted ? 4.2 : 3.2}
                   fill={ch.stroke}
-                  fillOpacity={isDimmed ? 0.2 : 0.9}
+                  fillOpacity={isDimmed ? 0.2 : 0.95}
                   filter="url(#hub-particle-glow)"
                 >
                   <animateMotion dur={ch.dur} begin={ch.begin} repeatCount="indefinite" path={pathD} />
@@ -224,20 +228,18 @@ export function OmnichannelHubIllustration() {
         </svg>
 
         {/* Central Noxira Communication Hub */}
-        <div
-          className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-20 flex flex-col items-center justify-center"
-        >
-          <div className="hub-pulse-ring absolute -inset-3 rounded-3xl border border-[#2563EB]/35 bg-[#2563EB]/10" />
-          <div className="relative w-24 h-24 sm:w-28 sm:h-28 rounded-2xl bg-[#0D182E]/95 border border-white/15 shadow-2xl backdrop-blur-md flex flex-col items-center justify-center p-2.5 text-center">
+        <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-20 flex flex-col items-center justify-center">
+          <div className="hub-pulse-ring absolute -inset-3 rounded-3xl border border-[#2563EB]/45 bg-[#2563EB]/15" />
+          <div className="relative w-28 h-28 sm:w-32 sm:h-32 rounded-2xl bg-[#0D182E]/95 border border-blue-400/30 shadow-2xl backdrop-blur-md flex flex-col items-center justify-center p-3 text-center">
             <Image
               src="/brand/noxira-logo-dark.png"
               alt="Noxira"
-              width={92}
-              height={22}
+              width={98}
+              height={24}
               className="h-5 sm:h-6 w-auto object-contain"
             />
-            <span className="mt-1.5 text-[9px] sm:text-[10px] font-semibold tracking-wide uppercase text-teal-300">
-              Unified Hub
+            <span className="mt-2 text-[9px] sm:text-[10px] font-semibold tracking-wide uppercase text-teal-300 leading-tight">
+              Noxira Communication Hub
             </span>
           </div>
         </div>
@@ -251,7 +253,7 @@ export function OmnichannelHubIllustration() {
             <div
               key={node.label}
               style={{ left: leftPct, top: topPct }}
-              className="absolute -translate-x-1/2 -translate-y-1/2 z-10 hidden sm:flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#152544]/90 border border-white/10 text-[10px] font-medium text-slate-300 backdrop-blur-sm shadow-sm"
+              className="absolute -translate-x-1/2 -translate-y-1/2 z-10 hidden sm:flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#152544]/95 border border-white/15 text-[10px] font-medium text-slate-200 backdrop-blur-sm shadow-sm"
             >
               <Icon className="w-3 h-3 text-teal-400" />
               <span>{node.label}</span>
@@ -279,19 +281,18 @@ export function OmnichannelHubIllustration() {
             >
               <div className="flex flex-col items-center gap-1.5 cursor-default">
                 <div
-                  className={`w-11 h-11 sm:w-13 sm:h-13 rounded-2xl border backdrop-blur-md flex items-center justify-center shadow-lg transition-transform duration-200 ${
+                  className={`w-11 h-11 sm:w-14 sm:h-14 rounded-2xl border backdrop-blur-md flex items-center justify-center shadow-lg transition-transform duration-200 ${
                     ch.iconBg
-                  } ${isHighlighted ? "scale-110 ring-2 ring-white/30" : ""}`}
+                  } ${isHighlighted ? "scale-110 ring-2 ring-white/35" : ""}`}
                 >
                   <Icon className="w-5 h-5 sm:w-6 sm:h-6" />
                 </div>
 
-                {/* Always clean short label on mobile; full highlighted label on desktop hover */}
                 <span
                   className={`px-2 py-0.5 rounded-full text-[10px] font-semibold whitespace-nowrap border transition-all duration-200 ${
                     isHighlighted
                       ? "bg-white text-[#101D35] border-white shadow-md"
-                      : "bg-[#0D182E]/90 text-slate-200 border-white/15"
+                      : "bg-[#0D182E]/95 text-slate-100 border-white/15"
                   }`}
                 >
                   {isHighlighted ? ch.label : ch.shortLabel}

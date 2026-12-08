@@ -1,46 +1,18 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
-import { SITE_CONFIG } from "@/lib/constants";
-import { SectionBackdrop } from "./SectionBackdrop";
+import { GlobalCtaSection, type GlobalCtaConfig } from "./GlobalCtaSection";
 
-export function FinalCtaAndFooter({ onOpenContact }: { onOpenContact: () => void }) {
+export function FinalCtaAndFooter({
+  onOpenContact,
+  cta,
+}: {
+  onOpenContact: () => void;
+  cta?: GlobalCtaConfig;
+}) {
   return (
     <>
-      <section className="relative bg-[#101D35] text-white py-16 overflow-hidden border-b border-white/10">
-        <SectionBackdrop variant="navy" />
-        <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
-          <h2 className="text-3xl sm:text-4xl font-bold tracking-tight">
-            Bring Your Business Conversations Together.
-          </h2>
-          <p className="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto">
-            Give your team one place to connect, engage, and manage customer conversations.
-          </p>
-          <div className="flex flex-wrap items-center justify-center gap-3.5 pt-2">
-            <Link
-              href="/product"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-[#2563EB] hover:bg-blue-700 text-white text-sm font-semibold transition-colors"
-            >
-              <span>Explore Noxira</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-            <a
-              href={SITE_CONFIG.loginUrl}
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-white/10 hover:bg-white/15 border border-white/20 text-white text-sm font-semibold transition-colors"
-            >
-              <span>Login</span>
-            </a>
-            <button
-              type="button"
-              onClick={onOpenContact}
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-white/10 hover:bg-white/15 border border-white/20 text-white text-sm font-semibold transition-colors"
-            >
-              <span>Book a Demo</span>
-            </button>
-          </div>
-        </div>
-      </section>
+      <GlobalCtaSection onOpenContact={onOpenContact} cta={cta} />
 
       <footer className="bg-[#0B1527] text-slate-300 py-14">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

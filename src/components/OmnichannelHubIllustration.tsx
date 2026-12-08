@@ -232,13 +232,14 @@ export function OmnichannelHubIllustration() {
           <div className="hub-pulse-ring absolute -inset-3.5 rounded-3xl border border-[#2563EB]/50 bg-[#2563EB]/15" />
           <div className="relative w-32 h-32 sm:w-36 sm:h-36 rounded-2xl bg-[#0B162C]/95 border border-blue-400/45 shadow-2xl backdrop-blur-md flex flex-col items-center justify-center p-3.5 text-center">
             <Image
-              src="/brand/noxira-logo-dark.png"
+              src="/brand/noxira-icon-512.png"
               alt="Noxira"
-              width={108}
-              height={26}
-              className="h-6 sm:h-7 w-auto object-contain"
+              width={64}
+              height={64}
+              priority
+              className="w-12 h-12 sm:w-14 sm:h-14 object-contain"
             />
-            <span className="mt-2.5 text-[10px] sm:text-[11px] font-bold tracking-wider uppercase text-teal-300 leading-tight">
+            <span className="mt-2 text-[10px] sm:text-[11px] font-bold tracking-wider uppercase text-teal-300 leading-tight">
               Noxira Communication Hub
             </span>
           </div>

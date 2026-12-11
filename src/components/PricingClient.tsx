@@ -37,7 +37,7 @@ export function PricingClient() {
             </h1>
             <p className="text-sm sm:text-base text-slate-300 max-w-2xl mx-auto">
               All plans include a 14-day trial and full access to the Noxira Unified Inbox. WhatsApp
-              Business and SMS provider charges are metered separately in your Communication Wallet.
+              Business conversation charges are metered separately in your Communication Wallet.
             </p>
 
             {/* Billing Interval Toggle */}
@@ -145,9 +145,17 @@ export function PricingClient() {
                           <span className="font-semibold text-[#111827] dark:text-white text-right">
                             {plan.limits.whatsapp}
                           </span>
-                          <span className="text-[#64748B] dark:text-slate-400">FB / IG / TG:</span>
+                          <span className="text-[#64748B] dark:text-slate-400">FB / IG:</span>
                           <span className="font-semibold text-[#111827] dark:text-white text-right">
-                            {plan.limits.facebook.split(" ")[0]} / {plan.limits.instagram.split(" ")[0]} / {plan.limits.telegram.split(" ")[0]}
+                            {plan.limits.facebook.split(" ")[0]} / {plan.limits.instagram.split(" ")[0]}
+                          </span>
+                          <span className="text-[#64748B] dark:text-slate-400">Telegram Bots:</span>
+                          <span className="font-semibold text-[#111827] dark:text-white text-right">
+                            {plan.limits.telegramBot}
+                          </span>
+                          <span className="text-[#64748B] dark:text-slate-400">Telegram Personal:</span>
+                          <span className="font-semibold text-[#111827] dark:text-white text-right">
+                            {plan.limits.telegramPersonal}
                           </span>
                           <span className="text-[#64748B] dark:text-slate-400">Web Widgets:</span>
                           <span className="font-semibold text-[#111827] dark:text-white text-right">
@@ -161,13 +169,9 @@ export function PricingClient() {
                           <span className="font-semibold text-[#111827] dark:text-white text-right">
                             {plan.limits.broadcastsPerMonth}
                           </span>
-                          <span className="text-[#64748B] dark:text-slate-400">Automations:</span>
+                          <span className="text-[#64748B] dark:text-slate-400">Recipients:</span>
                           <span className="font-semibold text-[#111827] dark:text-white text-right">
-                            {plan.limits.automationsActive}
-                          </span>
-                          <span className="text-[#64748B] dark:text-slate-400">AI Credits:</span>
-                          <span className="font-semibold text-[#111827] dark:text-white text-right">
-                            {plan.limits.aiCreditsPerMonth}
+                            {plan.limits.broadcastRecipientsPerMonth}
                           </span>
                         </div>
                       </div>
@@ -235,7 +239,7 @@ export function PricingClient() {
                   </h3>
                   <p className="text-sm text-[#64748B] dark:text-slate-400">
                     {enterprisePlan.description} Includes unlimited seats, channels, contacts,
-                    broadcasts, automations, AI credits, and API requests.
+                    broadcasts, and broadcast recipients.
                   </p>
                 </div>
                 <button
@@ -267,7 +271,7 @@ export function PricingClient() {
               </p>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {SEEDED_ADDONS.map((addon) => (
                 <div
                   key={addon.key}
@@ -306,10 +310,10 @@ export function PricingClient() {
                   Communication Wallet is Metered Separately
                 </div>
                 <p className="text-xs text-[#64748B] dark:text-slate-300 leading-relaxed">
-                  Your SaaS plan covers platform access, seats, channels, and workflow allowances.
-                  Carrier/provider messaging fees (such as WhatsApp Business conversations and SMS
-                  messages) are billed separately through your prepaid Communication Wallet with full
-                  transaction-level transparency.
+                  Your SaaS plan covers platform access, seats, channels, and broadcast allowances.
+                  Provider messaging fees (such as WhatsApp Business conversations) are billed
+                  separately through your prepaid Communication Wallet with full transaction-level
+                  transparency.
                 </p>
               </div>
             </div>

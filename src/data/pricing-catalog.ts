@@ -14,15 +14,12 @@ export interface SeededPlan {
     whatsapp: string;
     facebook: string;
     instagram: string;
-    telegram: string;
+    telegramBot: string;
+    telegramPersonal: string;
     widgets: string;
     contacts: string;
     broadcastsPerMonth: string;
     broadcastRecipientsPerMonth: string;
-    automationsActive: string;
-    automationExecutionsPerMonth: string;
-    aiCreditsPerMonth: string;
-    apiRequestsPerMonth: string;
     storage: string;
   };
   features: Array<{ label: string; enabled: boolean }>;
@@ -45,15 +42,12 @@ export const SEEDED_PLANS: SeededPlan[] = [
       whatsapp: "1 Number",
       facebook: "1 Page",
       instagram: "1 Account",
-      telegram: "1 Bot",
+      telegramBot: "1 Bot",
+      telegramPersonal: "1 Personal",
       widgets: "1 Widget",
       contacts: "500",
       broadcastsPerMonth: "5 / mo",
       broadcastRecipientsPerMonth: "500 / mo",
-      automationsActive: "2 Active",
-      automationExecutionsPerMonth: "500 / mo",
-      aiCreditsPerMonth: "0 (Add-on)",
-      apiRequestsPerMonth: "0 (Add-on)",
       storage: "512 MB",
     },
     features: [
@@ -61,9 +55,7 @@ export const SEEDED_PLANS: SeededPlan[] = [
       { label: "Website Live Chat Widget", enabled: true },
       { label: "Contacts & Broadcasts", enabled: true },
       { label: "Team Assignment & Basic Analytics", enabled: true },
-      { label: "Workflows & Automation", enabled: true },
-      { label: "AI Assistant", enabled: false },
-      { label: "Advanced Analytics & API Access", enabled: false },
+      { label: "Advanced Analytics & Audit Logs", enabled: false },
       { label: "Custom Team Roles & Priority Support", enabled: false },
     ],
   },
@@ -83,15 +75,12 @@ export const SEEDED_PLANS: SeededPlan[] = [
       whatsapp: "1 Number",
       facebook: "2 Pages",
       instagram: "2 Accounts",
-      telegram: "2 Bots",
+      telegramBot: "2 Bots",
+      telegramPersonal: "2 Personal",
       widgets: "2 Widgets",
       contacts: "2,500",
       broadcastsPerMonth: "20 / mo",
       broadcastRecipientsPerMonth: "2,500 / mo",
-      automationsActive: "5 Active",
-      automationExecutionsPerMonth: "2,500 / mo",
-      aiCreditsPerMonth: "500 / mo",
-      apiRequestsPerMonth: "10,000 / mo",
       storage: "2 GB",
     },
     features: [
@@ -99,16 +88,14 @@ export const SEEDED_PLANS: SeededPlan[] = [
       { label: "Website Live Chat Widget", enabled: true },
       { label: "Contacts & Broadcasts", enabled: true },
       { label: "Team Assignment & Basic Analytics", enabled: true },
-      { label: "Workflows & Automation", enabled: true },
-      { label: "AI Assistant (500 Credits/mo)", enabled: true },
-      { label: "Advanced Analytics & API Access", enabled: false },
+      { label: "Advanced Analytics & Audit Logs", enabled: false },
       { label: "Custom Team Roles & Priority Support", enabled: false },
     ],
   },
   {
     key: "professional",
     name: "Professional",
-    description: "Advanced routing, analytics, API access, and AI capabilities for established brands.",
+    description: "Advanced routing, analytics, and team collaboration tools for established brands.",
     isFeatured: true,
     isEnterprise: false,
     trialDays: 14,
@@ -121,15 +108,12 @@ export const SEEDED_PLANS: SeededPlan[] = [
       whatsapp: "3 Numbers",
       facebook: "5 Pages",
       instagram: "5 Accounts",
-      telegram: "5 Bots",
+      telegramBot: "5 Bots",
+      telegramPersonal: "3 Personal",
       widgets: "5 Widgets",
       contacts: "10,000",
       broadcastsPerMonth: "50 / mo",
       broadcastRecipientsPerMonth: "10,000 / mo",
-      automationsActive: "20 Active",
-      automationExecutionsPerMonth: "10,000 / mo",
-      aiCreditsPerMonth: "2,500 / mo",
-      apiRequestsPerMonth: "50,000 / mo",
       storage: "1 GB+",
     },
     features: [
@@ -137,16 +121,14 @@ export const SEEDED_PLANS: SeededPlan[] = [
       { label: "Website Live Chat Widget", enabled: true },
       { label: "Contacts & Broadcasts", enabled: true },
       { label: "Team Assignment & Advanced Analytics", enabled: true },
-      { label: "Workflows & Automation", enabled: true },
-      { label: "AI Assistant & Advanced AI (2,500 Credits/mo)", enabled: true },
-      { label: "API Access & Advanced Audit Logs", enabled: true },
+      { label: "Advanced Audit Logs", enabled: true },
       { label: "Priority Support", enabled: true },
     ],
   },
   {
     key: "business",
     name: "Business",
-    description: "High-capacity omnichannel operations with custom roles, advanced API, and priority SLA.",
+    description: "High-capacity omnichannel operations with custom roles, audit logs, and priority SLA.",
     isFeatured: false,
     isEnterprise: false,
     trialDays: 14,
@@ -159,15 +141,12 @@ export const SEEDED_PLANS: SeededPlan[] = [
       whatsapp: "5 Numbers",
       facebook: "10 Pages",
       instagram: "10 Accounts",
-      telegram: "10 Bots",
+      telegramBot: "10 Bots",
+      telegramPersonal: "5 Personal",
       widgets: "10 Widgets",
       contacts: "50,000",
       broadcastsPerMonth: "Unlimited",
       broadcastRecipientsPerMonth: "50,000 / mo",
-      automationsActive: "50 Active",
-      automationExecutionsPerMonth: "50,000 / mo",
-      aiCreditsPerMonth: "10,000 / mo",
-      apiRequestsPerMonth: "250,000 / mo",
       storage: "2 GB+",
     },
     features: [
@@ -176,8 +155,6 @@ export const SEEDED_PLANS: SeededPlan[] = [
       { label: "Unlimited Monthly Broadcasts", enabled: true },
       { label: "Custom Team Roles & Permissions", enabled: true },
       { label: "Advanced Analytics & Audit Logs", enabled: true },
-      { label: "AI Assistant & Advanced AI (10,000 Credits/mo)", enabled: true },
-      { label: "API Access (250,000 Requests/mo)", enabled: true },
       { label: "Priority SLA Support", enabled: true },
     ],
   },
@@ -195,15 +172,12 @@ export const SEEDED_PLANS: SeededPlan[] = [
       whatsapp: "Unlimited",
       facebook: "Unlimited",
       instagram: "Unlimited",
-      telegram: "Unlimited",
+      telegramBot: "Unlimited",
+      telegramPersonal: "Unlimited",
       widgets: "Unlimited",
       contacts: "Unlimited",
       broadcastsPerMonth: "Unlimited",
       broadcastRecipientsPerMonth: "Unlimited",
-      automationsActive: "Unlimited",
-      automationExecutionsPerMonth: "Unlimited",
-      aiCreditsPerMonth: "Unlimited",
-      apiRequestsPerMonth: "Unlimited",
       storage: "Unlimited",
     },
     features: [
@@ -266,26 +240,10 @@ export const SEEDED_ADDONS: SeededAddOn[] = [
     eligiblePlans: "Starter, Growth, Professional, Business",
   },
   {
-    key: "ai_credits_pack_1000",
-    name: "AI Credits Pack (1,000 Credits)",
-    description: "Monthly pack of 1,000 AI assistant and summary credits.",
-    price: 499,
-    unitLabel: "per pack / month",
-    eligiblePlans: "Starter, Growth, Professional, Business",
-  },
-  {
     key: "advanced_analytics_addon",
     name: "Advanced Analytics",
     description: "Unlock advanced funnel, SLA, and conversion analytics.",
     price: 799,
-    unitLabel: "flat / month",
-    eligiblePlans: "Starter, Growth",
-  },
-  {
-    key: "api_access_addon",
-    name: "API Access",
-    description: "Unlock REST API access and 25,000 monthly API requests.",
-    price: 999,
     unitLabel: "flat / month",
     eligiblePlans: "Starter, Growth",
   },

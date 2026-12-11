@@ -12,17 +12,18 @@ export function generateStaticParams() {
   return COMPARISON_PAGES.map((p) => ({ slug: p.slug }));
 }
 
-export function generateMetadata({
+export async function generateMetadata({
   params,
 }: {
-  params: { slug: string };
-}): Metadata {
-  const page = getComparisonPage(params.slug);
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const page = getComparisonPage(slug);
   if (!page) {
     return buildPageMetadata({
       title: "Comparison Not Found",
       description: "The requested comparison page could not be found.",
-      path: `/compare/${params.slug}`,
+      path: `/compare/${slug}`,
       noindex: true,
     });
   }
@@ -35,12 +36,13 @@ export function generateMetadata({
   });
 }
 
-export default function CompareDetailPage({
+export default async function CompareDetailPage({
   params,
 }: {
-  params: { slug: string };
+  params: Promise<{ slug: string }>;
 }) {
-  const page = getComparisonPage(params.slug);
+  const { slug } = await params;
+  const page = getComparisonPage(slug);
   if (!page) notFound();
 
   const articleSchema = {

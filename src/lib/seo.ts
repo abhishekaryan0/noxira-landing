@@ -76,7 +76,7 @@ export function buildOrganizationSchema() {
     url: SITE_CONFIG.siteUrl,
     logo: `${SITE_CONFIG.siteUrl}/brand/noxira-logo.png`,
     description:
-      "Noxira is an omnichannel business communication platform with CPaaS-oriented capabilities for managing WhatsApp Business, Instagram Direct, Facebook Messenger, Telegram, and Website Live Chat in one connected workspace.",
+      "Noxira is an omnichannel business messaging and customer communication management platform that helps businesses manage customer conversations across connected messaging channels, collaborate with teams, and organize customer communication from a unified workspace.",
     contactPoint: {
       "@type": "ContactPoint",
       email: SITE_CONFIG.salesEmail,
@@ -110,7 +110,7 @@ export function buildSoftwareApplicationSchema(input?: {
     url: input?.url || SITE_CONFIG.siteUrl,
     description:
       input?.description ||
-      "Omnichannel business communication platform unifying WhatsApp Business, Instagram Direct, Facebook Messenger, Telegram, Website Live Chat, team routing, broadcasts, and analytics.",
+      "Noxira is an omnichannel business messaging and customer communication management platform unifying WhatsApp Business, Instagram Direct, Facebook Messenger, Telegram, Website Live Chat, team routing, broadcasts, and analytics.",
     ...(input?.featureList && input.featureList.length > 0
       ? { featureList: input.featureList }
       : {}),

@@ -85,6 +85,8 @@ export function FinalCtaAndFooter({
                 <li><Link href="/resources/guides" className="hover:text-white">Guides</Link></li>
                 <li><Link href="/resources/glossary" className="hover:text-white">Glossary</Link></li>
                 <li><Link href="/resources/help-center" className="hover:text-white">Help Center</Link></li>
+                <li><Link href="/compare" className="hover:text-white">Comparisons</Link></li>
+                <li><Link href="/questions" className="hover:text-white">Questions &amp; Answers</Link></li>
                 <li><Link href="/privacy" className="hover:text-white">Privacy Policy</Link></li>
                 <li><Link href="/terms" className="hover:text-white">Terms of Service</Link></li>
               </ul>

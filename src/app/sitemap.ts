@@ -4,6 +4,7 @@ import { PRODUCT_PAGES } from "@/data/product-pages";
 import { CHANNEL_PAGES } from "@/data/channels-pages";
 import { SOLUTION_PAGES } from "@/data/solutions-pages";
 import { getPublishedBlogPosts } from "@/data/blog-posts";
+import { COMPARISON_PAGES } from "@/data/compare-pages";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
@@ -31,6 +32,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/resources/guides`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/resources/glossary`, lastModified: now, changeFrequency: "monthly", priority: 0.75 },
     { url: `${base}/resources/help-center`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/compare`, lastModified: now, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${base}/questions`, lastModified: now, changeFrequency: "weekly", priority: 0.85 },
     { url: `${base}/privacy`, lastModified: now, changeFrequency: "yearly", priority: 0.4 },
     { url: `${base}/terms`, lastModified: now, changeFrequency: "yearly", priority: 0.4 },
   ];
@@ -63,11 +66,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.75,
   }));
 
+  const compareRoutes: MetadataRoute.Sitemap = COMPARISON_PAGES.map((cmp) => ({
+    url: `${base}/compare/${cmp.slug}`,
+    lastModified: new Date(cmp.lastReviewed),
+    changeFrequency: "monthly",
+    priority: 0.8,
+  }));
+
   return [
     ...staticRoutes,
     ...productRoutes,
     ...channelRoutes,
     ...solutionRoutes,
+    ...compareRoutes,
     ...blogRoutes,
   ];
 }

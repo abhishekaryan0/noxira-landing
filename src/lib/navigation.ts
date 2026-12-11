@@ -205,4 +205,16 @@ export const RESOURCES_MENU_ITEMS: NavItem[] = [
     href: "/resources/help-center",
     icon: HelpCircle,
   },
+  {
+    title: "Platform Comparisons",
+    description: "Factual comparisons of omnichannel inbox and messaging platforms.",
+    href: "/compare",
+    icon: BookOpen,
+  },
+  {
+    title: "Questions & Answers",
+    description: "Direct answers to common business messaging and inbox questions.",
+    href: "/questions",
+    icon: HelpCircle,
+  },
 ];

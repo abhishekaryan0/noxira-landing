@@ -51,6 +51,22 @@ const RESOURCE_SECTIONS = [
     cta: "Open Help Center",
     icon: HelpCircle,
   },
+  {
+    title: "Platform Comparisons",
+    description:
+      "Transparent, criteria-based comparisons covering omnichannel messaging, shared inboxes, and channel coverage.",
+    href: "/compare",
+    cta: "View Comparisons",
+    icon: BookOpen,
+  },
+  {
+    title: "Questions & Answers",
+    description:
+      "Direct answers to common search questions about unified inboxes, WhatsApp accounts, and team workflows.",
+    href: "/questions",
+    cta: "Browse Q&A",
+    icon: HelpCircle,
+  },
 ];
 
 export default function ResourcesHubPage() {
